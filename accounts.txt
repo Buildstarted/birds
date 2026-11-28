@@ -1,0 +1,17 @@
+# Bluesky accounts to collect bird photos from, one handle per line.
+# Lines starting with # are ignored. Removing an account stops new
+# photos from it; the ones already collected stay.
+
+elnopower.bsky.social
+jocelynanderson.bsky.social
+stevewaycott.bsky.social
+mikemelton.bsky.social
+swede1952.bsky.social
+tarasmithson.bsky.social
+pamkeenwilliams.bsky.social
+markbirdingpinoso.bsky.social
+lorichirp.bsky.social
+one-hashtag-birds.bsky.social
+steddybirds.bsky.social
+dwebstersf.bsky.social
+leo-in-merimbula.bsky.social
