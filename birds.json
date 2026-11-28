@@ -7,7 +7,7 @@
     "swede1952.bsky.social": "2026-11-27T23:09:30.364+00:00",
     "tarasmithson.bsky.social": "2026-11-28T00:44:45.392+00:00",
     "pamkeenwilliams.bsky.social": "2026-11-25T02:48:45.629+00:00",
-    "markbirdingpinoso.bsky.social": "2026-11-27T12:41:13.914+00:00",
+    "markbirdingpinoso.bsky.social": "2026-11-28T07:51:22.767+00:00",
     "lorichirp.bsky.social": "2026-11-28T02:43:52.444+00:00",
     "one-hashtag-birds.bsky.social": "2026-11-21T17:06:30.198+00:00",
     "steddybirds.bsky.social": "2026-11-28T00:48:28.386+00:00",
@@ -15,6 +15,34 @@
     "leo-in-merimbula.bsky.social": "2026-11-27T07:23:47.341+00:00"
   },
   "posts": [
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n3e7sq6eo22x",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n3e7sq6eo22x",
+      "created": "2026-11-28T07:51:22.767+00:00",
+      "title": "My #birdoftheday #greenery is this super Little Bittern at Clot Del Galvany",
+      "text": "My #birdoftheday #greenery is this super Little Bittern at Clot Del Galvany. Normally super secretive this one sat out in the open for a while. #birds #birdphotography #naturephotography",
+      "images": [
+        "2026-11-28_my-birdoftheday-greenery-is-this-super-little-bitt_3n3e7sq6eo22x.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreicqsajkdu6hchfwdwcgkzpttorliuisu64sfziig6eir5k5r75dem"
+      ],
+      "handle": "markbirdingpinoso.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n3dysyauvk2x",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n3dysyauvk2x",
+      "created": "2026-11-28T05:46:15.043+00:00",
+      "title": "A super female Common Kestrel along the coast at Santa Pola the other day",
+      "text": "A super female Common Kestrel along the coast at Santa Pola the other day. Such beautiful birds and unusual for me to see one by the shore. #birds #birdphotography #birding #birdsofprey #naturephotography #Alicante",
+      "images": [
+        "2026-11-28_a-super-female-common-kestrel-along-the-coast-at-s_3n3dysyauvk2x.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreiek7k3z5tyzvddj4cgx6nyc26pzx76wm3mtftvjojecb43ksrt5x4"
+      ],
+      "handle": "markbirdingpinoso.bsky.social"
+    },
     {
       "uri": "at://did:plc:twu4iqyasazfles5q5ci2dz3/app.bsky.feed.post/3n3dqqceq322p",
       "url": "https://bsky.app/profile/mikemelton.bsky.social/post/3n3dqqceq322p",
