@@ -7,14 +7,56 @@
     "swede1952.bsky.social": "2026-11-27T23:09:30.364+00:00",
     "tarasmithson.bsky.social": "2026-11-28T08:48:17.973+00:00",
     "pamkeenwilliams.bsky.social": "2026-11-29T02:11:39.64+00:00",
-    "markbirdingpinoso.bsky.social": "2026-11-30T05:59:48.31+00:00",
+    "markbirdingpinoso.bsky.social": "2026-11-30T07:26:25.441+00:00",
     "lorichirp.bsky.social": "2026-11-30T02:40:33.112+00:00",
     "one-hashtag-birds.bsky.social": "2026-11-21T17:06:30.198+00:00",
     "steddybirds.bsky.social": "2026-11-29T22:21:59.18+00:00",
     "dwebstersf.bsky.social": "2026-11-27T16:32:38.068+00:00",
-    "leo-in-merimbula.bsky.social": "2026-11-29T09:15:04.34+00:00"
+    "leo-in-merimbula.bsky.social": "2026-11-30T07:17:22.859+00:00"
   },
   "posts": [
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n3j7dx53bc2r",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n3j7dx53bc2r",
+      "created": "2026-11-30T07:26:25.441+00:00",
+      "title": "My #birdoftheday #beaksopen is this European Robin who looks like it is giving someone a…",
+      "text": "My #birdoftheday #beaksopen is this European Robin who looks like it is giving someone a telling off!! #birds #birdphotography #birding #naturephotography",
+      "images": [
+        "2026-11-30_my-birdoftheday-beaksopen-is-this-european-robin-w_3n3j7dx53bc2r.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreic6gmhyhktxa2dfbfzy7k42yyarpjoer5mgp54g7ik4bze447ev64"
+      ],
+      "handle": "markbirdingpinoso.bsky.social",
+      "imageMeta": [
+        {
+          "width": 885,
+          "height": 976,
+          "hash": "TFIEq6~Uc6^iR7R+x?xHnT%exuoe"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:qs5j7nbwnd3d5ewx3co2qrgu/app.bsky.feed.post/3n3j6trotyc2k",
+      "url": "https://bsky.app/profile/leo-in-merimbula.bsky.social/post/3n3j6trotyc2k",
+      "created": "2026-11-30T07:17:22.859+00:00",
+      "title": "Superb Fairy-wren in full voice",
+      "text": "Superb Fairy-wren in full voice. #BirdOfTheDay #birds #WildOz",
+      "images": [
+        "2026-11-30_superb-fairy-wren-in-full-voice_3n3j6trotyc2k.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qs5j7nbwnd3d5ewx3co2qrgu/bafkreieqahdufbzfsrgbxjnu3t77hbv4zjtllke5sg7hdowotpafik45oq"
+      ],
+      "handle": "leo-in-merimbula.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1800,
+          "height": 1200,
+          "hash": "LCD]bqtM4mo|D%oz-;M__3M{Iot7"
+        }
+      ]
+    },
     {
       "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n3j2j2rcxc2r",
       "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n3j2j2rcxc2r",
