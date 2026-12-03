@@ -1,20 +1,489 @@
 {
   "accounts": {
-    "elnopower.bsky.social": "2026-12-02T01:31:04.885+00:00",
-    "jocelynanderson.bsky.social": "2026-12-02T00:20:01.269+00:00",
-    "stevewaycott.bsky.social": "2026-12-01T16:00:00+00:00",
+    "elnopower.bsky.social": "2026-12-03T00:11:34.224+00:00",
+    "jocelynanderson.bsky.social": "2026-12-03T00:16:14.237+00:00",
+    "stevewaycott.bsky.social": "2026-12-02T16:00:00+00:00",
     "mikemelton.bsky.social": "2026-11-30T16:00:20+00:00",
-    "swede1952.bsky.social": "2026-12-01T16:17:16.366+00:00",
+    "swede1952.bsky.social": "2026-12-02T20:31:01.179+00:00",
     "tarasmithson.bsky.social": "2026-12-01T23:41:47.295+00:00",
-    "pamkeenwilliams.bsky.social": "2026-12-01T18:54:18.935+00:00",
-    "markbirdingpinoso.bsky.social": "2026-12-02T07:12:23.165+00:00",
-    "lorichirp.bsky.social": "2026-12-02T02:46:32.67+00:00",
+    "pamkeenwilliams.bsky.social": "2026-12-03T02:04:13.623+00:00",
+    "markbirdingpinoso.bsky.social": "2026-12-03T07:51:43.311+00:00",
+    "lorichirp.bsky.social": "2026-12-03T02:58:03.297+00:00",
     "one-hashtag-birds.bsky.social": "2026-12-01T19:56:42.723+00:00",
-    "steddybirds.bsky.social": "2026-12-01T18:51:57.128+00:00",
-    "dwebstersf.bsky.social": "2026-12-01T18:37:20.236+00:00",
-    "leo-in-merimbula.bsky.social": "2026-12-01T10:52:23.015+00:00"
+    "steddybirds.bsky.social": "2026-12-02T13:54:42.209+00:00",
+    "dwebstersf.bsky.social": "2026-12-02T15:24:57.47+00:00",
+    "leo-in-merimbula.bsky.social": "2026-12-02T08:09:32.339+00:00"
   },
   "posts": [
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n3qs5x3ewk25",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n3qs5x3ewk25",
+      "created": "2026-12-03T07:51:43.311+00:00",
+      "title": "Another shot of the Sanderling from the coast the other day",
+      "text": "Another shot of the Sanderling from the coast the other day. Could not decide if this was better than the other one as it has the reflection? Definitely got its eye on me though. #birds #birdphotography #birding #naturephotography #Alicante",
+      "images": [
+        "2026-12-03_another-shot-of-the-sanderling-from-the-coast-the_3n3qs5x3ewk25.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreifq5qejdqi5l7t2ium4z6ztxy6wxanrniuac37lmr53tv6wnxpgce"
+      ],
+      "handle": "markbirdingpinoso.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1667,
+          "height": 1871,
+          "hash": "TBE.^f%10MXmkDxC0nXA-;VCRiog"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:uhpq3pceod4enyhye5bhhoyy/app.bsky.feed.post/3n3q6qlb3q227",
+      "url": "https://bsky.app/profile/pamkeenwilliams.bsky.social/post/3n3q6qlb3q227",
+      "created": "2026-12-03T02:04:13.623+00:00",
+      "title": "Lord, bless this food I'm about to receive, and forgive me for what I'm fixin' to do to…",
+      "text": "Lord, bless this food I'm about to receive, and forgive me for what I'm fixin' to do to the rest of this buffet.\n*Palm Warbler\n#birds",
+      "images": [
+        "2026-12-03_lord-bless-this-food-i-m-about-to-receive-and-forg_3n3q6qlb3q227.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:uhpq3pceod4enyhye5bhhoyy/bafkreibqxzqpkooaciyrteecskilsvohkrm7zwsbjuza7s34frrrm7qxmi"
+      ],
+      "handle": "pamkeenwilliams.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1443,
+          "height": 1083,
+          "hash": "LaJuAOWB_Nxu%eayRloe_4ofRjay"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:uhpq3pceod4enyhye5bhhoyy/app.bsky.feed.post/3n3q5t3we5c2o",
+      "url": "https://bsky.app/profile/pamkeenwilliams.bsky.social/post/3n3q5t3we5c2o",
+      "created": "2026-12-03T01:47:44.455+00:00",
+      "title": "So the Scaly-breasted munia's aka spice finch are still hanging with me and it looks like…",
+      "text": "So the Scaly-breasted munia's aka spice finch are still hanging with me and it looks like i got a dozen of the immatures they are bringing to the feeders.\n#birds",
+      "images": [
+        "2026-12-03_so-the-scaly-breasted-munia-s-aka-spice-finch-are_3n3q5t3we5c2o.jpg",
+        "2026-12-03_so-the-scaly-breasted-munia-s-aka-spice-finch-are_3n3q5t3we5c2o_2.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:uhpq3pceod4enyhye5bhhoyy/bafkreigpymzjruux4msrqu4mxegplxi4hjaeueh563qgigsgrx3mls6e54",
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:uhpq3pceod4enyhye5bhhoyy/bafkreidfkccshdfxqzo6n5xjajwsvgnh3j6qj3rpvtl6wpogkmwkg3abji"
+      ],
+      "handle": "pamkeenwilliams.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2755,
+          "height": 2067,
+          "hash": "LYJbaOyE~qs8%%XTacjE~pacV?kD"
+        },
+        {
+          "width": 3943,
+          "height": 2959,
+          "hash": "LaIr4^s:_Nozbaayofjs_4W;V?s:"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n3pypi2eyc24",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n3pypi2eyc24",
+      "created": "2026-12-03T00:16:14.237+00:00",
+      "title": "A cute Tufted Titmouse looking hopeful that peanuts will be soon offered (which they…",
+      "text": "A cute Tufted Titmouse looking hopeful that peanuts will be soon offered (which they were.)",
+      "images": [
+        "2026-12-03_a-cute-tufted-titmouse-looking-hopeful-that-peanut_3n3pypi2eyc24.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreie5o5nygbyiivslitojmwskizbzntalbdu7p7r46wv2wnt3yij4aa"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3282,
+          "height": 3126,
+          "hash": "LMDS{]ROIVR%_4RPM{M_X9RPspRP"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n3pyh4yn4k2n",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n3pyh4yn4k2n",
+      "created": "2026-12-03T00:11:34.224+00:00",
+      "title": "Pied-billed Grebe",
+      "text": "Pied-billed Grebe.\n\n A small, chunky, brown water bird with a thick bill that develops a black ring in breeding season, giving it its name.  The most widespread grebe in the Americas, known for its ability to \"crash-dive\" to escape danger and for building floating nests.\n\n\uD83D\uDCF8: @sheron.66_photography",
+      "images": [
+        "2026-12-03_pied-billed-grebe_3n3pyh4yn4k2n.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreifzqre37a7uzofuhpl3miixmgcomniesf7fwfrcdnllcmdfkkm26e"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 972,
+          "height": 729,
+          "hash": "L79Hd|.5EGIUXcM|xbxaI+Rnxct7"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n3pycuc3rc2n",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n3pycuc3rc2n",
+      "created": "2026-12-03T00:09:10.877+00:00",
+      "title": "Sapphire Flycatcher",
+      "text": "Sapphire Flycatcher\n\n It is found in Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, and Vietnam. Its natural habitat is subtropical or tropical moist montane forests.\n\nBreeding adult male is royal blue with a white belly and orange throat and chest.\n\n\uD83D\uDCF8: @bijoyadhikary.wildlife",
+      "images": [
+        "2026-12-03_sapphire-flycatcher_3n3pycuc3rc2n.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreigwobg4d4cbdtoswv4uolypso36r4cgto3ymtzfbjbqtf2rhcnup4"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 862,
+          "height": 1207,
+          "hash": "TCB5wZRRTkC2WCR#9:Evv=_0$koQ"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n3py6nifok2n",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n3py6nifok2n",
+      "created": "2026-12-03T00:06:49.529+00:00",
+      "title": "Sumatran Trogon",
+      "text": "Sumatran Trogon. \n\nThe male is blue-grey with a red beak and a pale blue patch of skin around the eye.\n\nIt is endemic to the Indonesian island of Sumatra. \n\nSumatran Trogons are still-hunting predators that wait motionless on a branch until prey is near, and then attacks. \n\n\uD83D\uDCF8: @frankie.low33",
+      "images": [
+        "2026-12-03_sumatran-trogon_3n3py6nifok2n.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreihpcnocr27sbg6bdffa5ogg46a6kwweq5hetr6y4ma5c3cqmu2r5a"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1342,
+          "hash": "T7Bp:#J9K1~mE2OutlaKr?JEs*-N"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n3pxzqufvc2n",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n3pxzqufvc2n",
+      "created": "2026-12-03T00:04:05.296+00:00",
+      "title": "Wilson's Warbler",
+      "text": "Wilson's Warbler\n\n It is greenish above and yellow below, with rounded wings and a long, slim tail. The male has a black crown patch.  It breeds across Canada and south through the western United States, and winters from Mexico south through much of Central America. \n\n\uD83D\uDCF8: @davidslikkersphoto",
+      "images": [
+        "2026-12-03_wilson-s-warbler_3n3pxzqufvc2n.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreidzc3qfmlutwarr4vyozcuiwy2fhxuyhzc7sh2l3vyse5bhig5avq"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "hash": "TAEVD|?90pE3t2NH4}E8?79jIu?A"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n3pxtstzms2n",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n3pxtstzms2n",
+      "created": "2026-12-03T00:00:46.052+00:00",
+      "title": "White Monjita",
+      "text": "White Monjita\n\n It is found in Brazil, in regions of Caatinga and Pantanal. It is also found in the Paraguay, Argentina, Bolivia, and Uruguay. Its natural habitats are subtropical or tropical dry shrubland and heavily degraded former forest.\n\n\uD83D\uDCF8: @klassmannphoto",
+      "images": [
+        "2026-12-03_white-monjita_3n3pxtstzms2n.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreiedvtngqwicrm7arzbo642g4w74enaftjeweutpddd5apwqb3fmga"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1297,
+          "hash": "TPIX8BxuD$~Bt7RjDijYtS$$n$t7"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n3ptm63t2k2g",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n3ptm63t2k2g",
+      "created": "2026-12-02T22:44:54.435+00:00",
+      "title": "A Golden-crowned Kinglet hovers while checking out branches for tiny caterpillars",
+      "text": "A Golden-crowned Kinglet hovers while checking out branches for tiny caterpillars.",
+      "images": [
+        "2026-12-02_a-golden-crowned-kinglet-hovers-while-checking-out_3n3ptm63t2k2g.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreian5hffirqif4esvhos45yimu3avulmguezxyiuuv7xwdbh7dk44u"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2528,
+          "height": 2040,
+          "hash": "LOO|b3D*_4t7?bozxuay_4M{9Et8"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n3pp6rys7c2n",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n3pp6rys7c2n",
+      "created": "2026-12-02T21:25:50.585+00:00",
+      "title": "This Regent Honeyeater, captured by photographer Jan Wegener, is pure magic",
+      "text": "This Regent Honeyeater, captured by photographer Jan Wegener, is pure magic.\n\nOne of Australia’s most Endangered birds, moments like this remind us exactly why they’re worth protecting.\n\nHave you spotted a Regent Honeyeater?",
+      "images": [
+        "2026-12-02_this-regent-honeyeater-captured-by-photographer-ja_3n3pp6rys7c2n.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreieciq6pqjq7u3663pzb45o64gfq772xg6ypyu4jk5js55ht457vyu"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1440,
+          "hash": "TcLXP2-.-o~VoLt7x[RjRkxuj]WX"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n3poytfmes2n",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n3poytfmes2n",
+      "created": "2026-12-02T21:22:30.726+00:00",
+      "title": "Southern Ground-hornbill (Bucorvus leadbeateri)",
+      "text": "Southern Ground-hornbill (Bucorvus leadbeateri) in South Africa by Emin Yogurtcuoglu, the birddetective. www.instagram.com/p/CbN-n2CLKk5/",
+      "images": [
+        "2026-12-02_southern-ground-hornbill-bucorvus-leadbeateri_3n3poytfmes2n.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreib5egqvmujp3f3i5iib5v4hkhjxtbbgwwgdi4bz3eqjixfblnzppe"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "hash": "TQNIBSW@_LPnoI+]^jofE#-VbHWB"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n3powkzeb22n",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n3powkzeb22n",
+      "created": "2026-12-02T21:21:14.828+00:00",
+      "title": "Ruby-throated Hummingbird (Archilochus colubris)",
+      "text": "- Ruby-throated Hummingbird (Archilochus colubris) in Connecticut, USA \n- Photo courtesy of Brian Kulvete",
+      "images": [
+        "2026-12-02_ruby-throated-hummingbird-archilochus-colubris_3n3powkzeb22n.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreihlpqj3lltzgrslnsdhflh7rfnpkdckrsxttezi4bo7lmbjclwnta"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 900,
+          "height": 675,
+          "hash": "L8ELvb}_A9$^~UsYOWRis=ogV@M{"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:mqqstj5yzs6bgj52qc3hujdo/app.bsky.feed.post/3n3pm4qy3ns2g",
+      "url": "https://bsky.app/profile/swede1952.bsky.social/post/3n3pm4qy3ns2g",
+      "created": "2026-12-02T20:31:01.179+00:00",
+      "title": "Windblown Grace",
+      "text": "Windblown Grace\n\nNovember mornings on the beach can be chilly. Perched atop a dune, this snowy egret (Egretta thula) has fluffed its ...\n\n1/2\n\n#photo #photography #photographer #photographylovers #wildlife #nature #bird #birds #birding #birdwatching #birdphotography #heron #egret #snowyegret",
+      "images": [
+        "2026-12-02_windblown-grace_3n3pm4qy3ns2g.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mqqstj5yzs6bgj52qc3hujdo/bafkreifosw6whbox7akanj2nmasf23umfsow32guzo6zgsvb3cdblqyj2a"
+      ],
+      "handle": "swede1952.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1060,
+          "height": 711,
+          "hash": "LFFY+B-;0fNe5St6aeNHm+R+={xC"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:dmzsfmbh2ieyhexwrpq3ud6f/app.bsky.feed.post/3n3p4ybikpw2k",
+      "url": "https://bsky.app/profile/stevewaycott.bsky.social/post/3n3p4ybikpw2k",
+      "created": "2026-12-02T16:00:00+00:00",
+      "title": "Another photo of this lovely Palm Warbler looking stunning amongst the brightly lit fall…",
+      "text": "Another photo of this lovely Palm Warbler looking stunning amongst the brightly lit fall foliage. \n\nCharters Settlement, #NewBrunswick, Canada\nOctober 2026\n\n\uD83D\uDCF8 #birds #warbler #PAWA #nature #wildlife #photography #Nikon #Z9 #Nikkor800pf",
+      "images": [
+        "2026-12-02_another-photo-of-this-lovely-palm-warbler-looking_3n3p4ybikpw2k.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dmzsfmbh2ieyhexwrpq3ud6f/bafkreiexrhjer4pacc6dix3l3zlwrvo77g2if4efvfsyfu4gdiz3di4o6e"
+      ],
+      "handle": "stevewaycott.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2048,
+          "height": 1365,
+          "hash": "LFIOL6%P04M[?jIWIK$]x]IVV[%K"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6xyihaau4crtjdl3j4mfdp7o/app.bsky.feed.post/3n3p2zhybyk2v",
+      "url": "https://bsky.app/profile/dwebstersf.bsky.social/post/3n3p2zhybyk2v",
+      "created": "2026-12-02T15:24:57.47+00:00",
+      "title": "An Acorn Woodpecker takes a quick break before poking around for some more insects",
+      "text": "An Acorn Woodpecker takes a quick break before poking around for some more insects.\n#BirdoftheDay #PatchesOfWhite #woodpeckers #birds #nature",
+      "images": [
+        "2026-12-02_an-acorn-woodpecker-takes-a-quick-break-before-pok_3n3p2zhybyk2v.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6xyihaau4crtjdl3j4mfdp7o/bafkreibmqwwxvievh4svdhwrrsq5akilwclxxs55mazzws7fpzz6rz5rve"
+      ],
+      "handle": "dwebstersf.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1650,
+          "height": 2200,
+          "hash": "TACPt?-70c9]NGxCD#XA-;xUxHSi"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n3owlonkkc2r",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n3owlonkkc2r",
+      "created": "2026-12-02T14:05:39.724+00:00",
+      "title": "Via Rob: It's Alan's #BirdOfTheDay and his theme is #PatchesOfWhite, birds with patches of…",
+      "text": "Via Rob: It's Alan's #BirdOfTheDay and his theme is #PatchesOfWhite, birds with patches of white plumage.\nThe Alt theme is #Paridae, any of the species.\n\nBesides the standard white chin, this Canada Goose has a white patch on the forehead! (likely leucistic) #birds #photography #ECK",
+      "images": [
+        "2026-12-02_via-rob-it-s-alan-s-birdoftheday-and-his-theme-is_3n3owlonkkc2r.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreiebfyux6iggmtqzecz7djr4wkfeectmgquhwiw3ajxn3zpql5pqam"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3144,
+          "height": 2744,
+          "hash": "LHJa.f.7_NxaE1MxR+bHH=ozIooy"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n3ovy3lm722i",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n3ovy3lm722i",
+      "created": "2026-12-02T13:54:42.209+00:00",
+      "title": "This #HolidayRobin #ForJanet eyes it’s territory",
+      "text": "This #HolidayRobin #ForJanet eyes it’s territory. #birds #robins #birdphotography #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-02_this-holidayrobin-forjanet-eyes-it-s-territory_3n3ovy3lm722i.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreia6svmzamcfrfmkp2z66xyt5ov2i6h4ladpzw5qwtkhdmz5dfzttq"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1305,
+          "height": 1530,
+          "hash": "T6E3-7?[UEv;eoH]PQtemTIJ%x.7"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:mqqstj5yzs6bgj52qc3hujdo/app.bsky.feed.post/3n3ovb2nibc2u",
+      "url": "https://bsky.app/profile/swede1952.bsky.social/post/3n3ovb2nibc2u",
+      "created": "2026-12-02T13:41:49.473+00:00",
+      "title": "Middle of Nowhere",
+      "text": "Middle of Nowhere\n\nWell, everything has to be somewhere, right? These yellow crowned night herons (Nyctanassa violacea) just happened to be in the middle of the Caribbean Sea, no land in sight. They paralleled a ship I was on for about an hour headed south. For this image.",
+      "images": [
+        "2026-12-02_middle-of-nowhere_3n3ovb2nibc2u.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mqqstj5yzs6bgj52qc3hujdo/bafkreicwdhsguesmmbcysezooa2eroqtq6k5bpxcctsvavxflaruzzlpte"
+      ],
+      "handle": "swede1952.bsky.social",
+      "imageMeta": [
+        {
+          "width": 717,
+          "height": 641,
+          "hash": "LCDU.c.AWBtTbykZo#kDRQR*Vqae"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n3ov7hghzk2v",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n3ov7hghzk2v",
+      "created": "2026-12-02T13:40:55.761+00:00",
+      "title": "For Alan’s Alt theme of #Paridae here’s the much-loved tufted titmouse in full tuftedness",
+      "text": "For Alan’s Alt theme of #Paridae here’s the much-loved tufted titmouse in full tuftedness! #BirdOfTheDay #birds #PatchesOfWhite #backyardbirds #titmouse #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-02_for-alan-s-alt-theme-of-paridae-here-s-the-much-lo_3n3ov7hghzk2v.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreiasnfn3uvuyrriwxrac7e6cxvwuvruslswkifay4bip6q2xvwoxt4"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2810,
+          "height": 1873,
+          "hash": "L89aHV4n0J_3V|RjM{%L9E%N-;D%"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n3osyksti224",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n3osyksti224",
+      "created": "2026-12-02T13:01:16.93+00:00",
+      "title": "One of its #PatchesOfWhite gives the white-throated sparrow its name",
+      "text": "One of its #PatchesOfWhite gives the white-throated sparrow its name. #BirdOfTheDay #birds #sparrows #backyardbirds #birdphotography #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-02_one-of-its-patchesofwhite-gives-the-white-throated_3n3osyksti224.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreihdf3yqyqtrd43nty55wrjjjwmptdkwuiuuevs3tpb52upcptgeqa"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2104,
+          "height": 1470,
+          "hash": "LECP%{.OOk~pDkIBbDRiEvbvsrM{"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:qs5j7nbwnd3d5ewx3co2qrgu/app.bsky.feed.post/3n3ocov4lq22o",
+      "url": "https://bsky.app/profile/leo-in-merimbula.bsky.social/post/3n3ocov4lq22o",
+      "created": "2026-12-02T08:09:32.339+00:00",
+      "title": "Wonga Pigeon",
+      "text": "Wonga Pigeon. #BirdOfTheDay #birds #WildOz",
+      "images": [
+        "2026-12-02_wonga-pigeon_3n3ocov4lq22o.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qs5j7nbwnd3d5ewx3co2qrgu/bafkreihhmwjgxzc3fkepz2hmuzmzmg3px3n57c33dqjkqoa2qofa2znhuy"
+      ],
+      "handle": "leo-in-merimbula.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1800,
+          "height": 1200,
+          "hash": "L8AT}%H[M^xv0LtjeWtPd?tQoiRj"
+        }
+      ]
+    },
     {
       "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n3o7iosg2s2l",
       "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n3o7iosg2s2l",
