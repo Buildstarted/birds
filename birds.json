@@ -1,20 +1,510 @@
 {
   "accounts": {
-    "elnopower.bsky.social": "2026-12-10T20:04:22.884+00:00",
-    "jocelynanderson.bsky.social": "2026-12-10T22:21:23.785+00:00",
-    "stevewaycott.bsky.social": "2026-12-11T02:40:08.254+00:00",
+    "elnopower.bsky.social": "2026-12-12T04:16:25.462+00:00",
+    "jocelynanderson.bsky.social": "2026-12-12T00:13:48.63+00:00",
+    "stevewaycott.bsky.social": "2026-12-11T23:41:07.545+00:00",
     "mikemelton.bsky.social": "2026-12-07T23:59:44.4+00:00",
-    "swede1952.bsky.social": "2026-12-10T22:08:16.911+00:00",
-    "tarasmithson.bsky.social": "2026-12-11T07:12:47.233+00:00",
+    "swede1952.bsky.social": "2026-12-11T21:20:25.244+00:00",
+    "tarasmithson.bsky.social": "2026-12-11T17:20:59.216+00:00",
     "pamkeenwilliams.bsky.social": "2026-12-09T00:50:49.265+00:00",
-    "markbirdingpinoso.bsky.social": "2026-12-11T07:55:40.432+00:00",
-    "lorichirp.bsky.social": "2026-12-11T02:18:47.563+00:00",
-    "one-hashtag-birds.bsky.social": "2026-12-10T16:43:30.095+00:00",
-    "steddybirds.bsky.social": "2026-12-10T23:47:45.655+00:00",
-    "dwebstersf.bsky.social": "2026-12-10T16:14:30.566+00:00",
-    "leo-in-merimbula.bsky.social": "2026-12-11T07:31:59.556+00:00"
+    "markbirdingpinoso.bsky.social": "2026-12-12T05:41:56.34+00:00",
+    "lorichirp.bsky.social": "2026-12-12T02:54:05.095+00:00",
+    "one-hashtag-birds.bsky.social": "2026-12-11T19:09:14.165+00:00",
+    "steddybirds.bsky.social": "2026-12-11T13:18:42.975+00:00",
+    "dwebstersf.bsky.social": "2026-12-11T16:06:03.864+00:00",
+    "leo-in-merimbula.bsky.social": "2026-12-12T07:52:55.559+00:00"
   },
   "posts": [
+    {
+      "uri": "at://did:plc:qs5j7nbwnd3d5ewx3co2qrgu/app.bsky.feed.post/3n4hggf4nu22x",
+      "url": "https://bsky.app/profile/leo-in-merimbula.bsky.social/post/3n4hggf4nu22x",
+      "created": "2026-12-12T07:52:55.559+00:00",
+      "title": "Striated Thornbill",
+      "text": "Striated Thornbill. #BirdOfTheDay #birds #WildOz",
+      "images": [
+        "2026-12-12_striated-thornbill_3n4hggf4nu22x.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qs5j7nbwnd3d5ewx3co2qrgu/bafkreif67xjojdakjo4otvjk4637ktjjwyqbd53kpzrye325cx3srpghaq"
+      ],
+      "handle": "leo-in-merimbula.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1024,
+          "height": 683,
+          "hash": "L7EDCHpJTW~B?[jbIVbvbuRPr?kB"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n4h745yh7c2b",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n4h745yh7c2b",
+      "created": "2026-12-12T05:41:56.34+00:00",
+      "title": "Let’s brighten the weekend up with one of the male White-spotted Bluethroats from my local…",
+      "text": "Let’s brighten the weekend up with one of the male White-spotted Bluethroats from my local spring. Putting its best foot forward. #birds #birdphotography #birding #naturephotography #Alicante",
+      "images": [
+        "2026-12-12_let-s-brighten-the-weekend-up-with-one-of-the-male_3n4h745yh7c2b.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreifaktxxnxljidd6jhppvxa7wjuy2cyvamuouc7vwahxpw7m5atidi"
+      ],
+      "handle": "markbirdingpinoso.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1245,
+          "height": 1616,
+          "hash": "TGJa11?FVs4:D*xa~nt6WsV@odxt"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4h2dasm2s2q",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4h2dasm2s2q",
+      "created": "2026-12-12T04:16:25.462+00:00",
+      "title": "Eurasian Jay",
+      "text": "Eurasian Jay.\n\n It has pinkish brown plumage with a black stripe on each side of a whitish throat, a bright blue panel on the upper wing and a black tail. It occurs over a vast region from Europe and Africa to the Indian subcontinent and to  Asia.\n\n\uD83D\uDCF8: @j.van.lente",
+      "images": [
+        "2026-12-12_eurasian-jay_3n4h2dasm2s2q.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreigovro2jmeisvp7dx3aqzxfltuqpdndweezknof2wphyhod63jt2m"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1536,
+          "height": 2048,
+          "hash": "T8C7J?pH9q*FbJi%T6x@xLNYSxs;"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n4gvpzcrqs2p",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n4gvpzcrqs2p",
+      "created": "2026-12-12T02:54:05.095+00:00",
+      "title": "From the archives for #SquirrelSaturday, an Eastern Grey #squirrel",
+      "text": "From the archives for #SquirrelSaturday, an Eastern Grey #squirrel! #mammal #rodent #birds #birdphotography #ECK",
+      "images": [
+        "2026-12-12_from-the-archives-for-squirrelsaturday-an-eastern_3n4gvpzcrqs2p.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreifnc4wspvh4xsxjixqnmsax7pobqxajosrksodacuposttas7an3i"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 2694,
+          "hash": "L9E:S5?KMwy3~RxYMznmOftJ$naR"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4gnkbcy6c2d",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4gnkbcy6c2d",
+      "created": "2026-12-12T00:27:42.245+00:00",
+      "title": "Northern Barred-Woodcreeper  Camaquiri Conservation Initiative, July 2026",
+      "text": "Northern Barred-Woodcreeper  Camaquiri Conservation Initiative, July 2026\n\n\uD83D\uDCF7 David Husic",
+      "images": [
+        "2026-12-12_northern-barred-woodcreeper-camaquiri-conservation_3n4gnkbcy6c2d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreih3nlyvh3idukrh2vqml5safngkjlgaprulsz3vvew274lbw4z4qu"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1638,
+          "height": 2048,
+          "hash": "TBA^p{D76^.RrrW?u4n3rsl8R5t2"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n4gmrge66k2e",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n4gmrge66k2e",
+      "created": "2026-12-12T00:13:48.63+00:00",
+      "title": "A Brown Creeper working his/her way up a tree",
+      "text": "A Brown Creeper working his/her way up a tree. They tend to prefer trees with craggy bark.",
+      "images": [
+        "2026-12-12_a-brown-creeper-working-his-her-way-up-a-tree_3n4gmrge66k2e.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreicq5pegk6taahyo4pzca2cju5ybzugoozvh3gll4fez7hxsph5k34"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 3089,
+          "hash": "LdC%aL?c?wxvayWBWBWBWBayWBay"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4gjynla6c2d",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4gjynla6c2d",
+      "created": "2026-12-11T23:24:09.889+00:00",
+      "title": "Barred Fruiteater",
+      "text": "Barred Fruiteater\nMale\n\n It is found in Bolivia, Colombia, Ecuador, Peru, and Venezuela.\n\nChunky, short-tailed, flat-headed bird. On both sexes, note red bill and legs and pale eye varying from orange to gray to whitish. Fairly common in stunted forested habitats.\n\n\uD83D\uDCF8: @rogermacks.bird.photos",
+      "images": [
+        "2026-12-11_barred-fruiteater_3n4gjynla6c2d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreid5ykv6e4cxj66hxe3kefqtgs26sus7vqhj3kxxrbz6rpoegscnte"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1301,
+          "hash": "TGECz9?[S|?YXRXORjoHadxuxtbE"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4gjsbqtes2d",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4gjsbqtes2d",
+      "created": "2026-12-11T23:20:36.167+00:00",
+      "title": "Eurasian Blue Tit",
+      "text": "Eurasian Blue Tit. \n\nIt is easily recognizable by its blue and yellow plumage and small size.\n\nA typical blue tit has an intensively blue crown and dark blue line passing through its eyes\n\nThey are widely distributed across the UK, Europe, and parts of the Middle East and North Africa.\n\n\uD83D\uDCF8: @juangoka",
+      "images": [
+        "2026-12-11_eurasian-blue-tit_3n4gjsbqtes2d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreif3a7fizyeoq6uholh5owkqlbhasxwnd3dpel3m2wajgu3acomaka"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1364,
+          "hash": "T5AmPLs:Qk~V#jaJZ#oaKkQ-XTXT"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4gjmhfia22d",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4gjmhfia22d",
+      "created": "2026-12-11T23:17:20.76+00:00",
+      "title": "Western Yellow Wagtail (Motacilla flava)",
+      "text": "- Western Yellow Wagtail (Motacilla flava) in the Netherlands \n- Photo courtesy of Robert Moeliker.",
+      "images": [
+        "2026-12-11_western-yellow-wagtail-motacilla-flava_3n4gjmhfia22d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreihe336htgr7h3xmr5ocvpsq7ccv7f2vjyjasxtuvlosqyfnyapplq"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1707,
+          "height": 2048,
+          "hash": "TCNFby]pvo}Y[uNxxuI:JO]XrsTC"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4gjkddgxk2d",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4gjkddgxk2d",
+      "created": "2026-12-11T23:16:09.39+00:00",
+      "title": "Great Crested Grebe",
+      "text": "Great Crested Grebe \n\n  Characterised by its distinctive appearance, featuring striking black & white plumage, & elaborate courtship display  involving synchronised dances & displays.\nJuveniles are recognised by  their heads featuring alternating black and white stripes.\n\n\uD83D\uDCF8: @hansmolenaar_",
+      "images": [
+        "2026-12-11_great-crested-grebe_3n4gjkddgxk2d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreiczozcd3e4wqsh4lmwoynw3bfltkfwbl2dt6qxw6hft3xgmffdpbe"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1349,
+          "hash": "TQJH?HR69Z9DxtNHIrj?t7R%V_so"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4gjamvk722d",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4gjamvk722d",
+      "created": "2026-12-11T23:10:43.875+00:00",
+      "title": "Red-backed Shrike",
+      "text": "Red-backed Shrike \n\n  Its breeding range is from  Europe  to Russia. It is migratory and winters in areas of Africa.\n\nit hunts from prominent perches, and impales corpses on thorns or barbed wire as a \"larder.\" This practice has earned it the nickname of \"butcher bird.\"\n\n\uD83D\uDCF8: @hamid.reza.saedi",
+      "images": [
+        "2026-12-11_red-backed-shrike_3n4gjamvk722d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreibv6lr66y3y4vsnpyjw4uvixkwkouhuhp3h47vewmoyb5lfhmykzi"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1120,
+          "height": 1424,
+          "hash": "T8FP4fN29Z{FENI:_EJ4sENHV@s."
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4gizko34c2d",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4gizko34c2d",
+      "created": "2026-12-11T23:06:46.646+00:00",
+      "title": "Rusty-margined Flycatcher",
+      "text": "Rusty-margined Flycatcher\n\n It is found in Panama and every mainland South American country except Chile and Uruguay, though only as a vagrant to Argentina. \n Found in a variety of open wooded habitats such as forest edge and second growth, often around water.\n\n\uD83D\uDCF8: @celsobirds",
+      "images": [
+        "2026-12-11_rusty-margined-flycatcher_3n4gizko34c2d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreiaoonllzghtjemgyeuzdnlwskogindsqrdq5272uosq6jnhe3mlda"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1323,
+          "hash": "TCEWE8}@RCYfEh9[I=Z,+cRDbb-n"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n4gholokqc2f",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n4gholokqc2f",
+      "created": "2026-12-11T22:42:44.866+00:00",
+      "title": "A Red-tailed Hawk flares the tail feathers while taking off to find another spot to hunt",
+      "text": "A Red-tailed Hawk flares the tail feathers while taking off to find another spot to hunt.",
+      "images": [
+        "2026-12-11_a-red-tailed-hawk-flares-the-tail-feathers-while-t_3n4gholokqc2f.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreia5rpkuyaeqc6wecbsda4zlw7uamhprayv45iv2ljtsbctv7ec4gi"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2890,
+          "height": 1926,
+          "hash": "LAGbYa-?I9-n%$kCD%o~0~s=s:I:"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:mqqstj5yzs6bgj52qc3hujdo/app.bsky.feed.post/3n4gd3euwf22h",
+      "url": "https://bsky.app/profile/swede1952.bsky.social/post/3n4gd3euwf22h",
+      "created": "2026-12-11T21:20:25.244+00:00",
+      "title": "Ducks at Dawn",
+      "text": "Ducks at Dawn\n\nThese are part of a flock of hooded mergansers (Lophodytes cucullatus) that I saw ...\n\n1/2\n\n#photo #photography #photographer #photographylovers #wildlife #nature #bird #birds #birding #birdwatching #birdphotography #waterfowl #ducks #hoodedmergansers",
+      "images": [
+        "2026-12-11_ducks-at-dawn_3n4gd3euwf22h.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mqqstj5yzs6bgj52qc3hujdo/bafkreiagw5ehjvfpoqbo753g6zfxuaouzz6f2ql2girkld7q76dbc6ypiy"
+      ],
+      "handle": "swede1952.bsky.social",
+      "imageMeta": [
+        {
+          "width": 512,
+          "height": 216,
+          "hash": "LVGlx2-:Riof~Cs:R*of-UxsR+oK"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:grtbnlnfhkn56vclg4bzs7n3/app.bsky.feed.post/3n4g3qsgun22s",
+      "url": "https://bsky.app/profile/one-hashtag-birds.bsky.social/post/3n4g3qsgun22s",
+      "created": "2026-12-11T19:09:14.165+00:00",
+      "title": "Western Bluebird",
+      "text": "Western Bluebird\n\n#birds",
+      "images": [
+        "2026-12-11_western-bluebird_3n4g3qsgun22s.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:grtbnlnfhkn56vclg4bzs7n3/bafkreigujvljxz4sgqvggilvkutph2uh6oh7el3iag3mrlmzwm656dkk6m"
+      ],
+      "handle": "one-hashtag-birds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1691,
+          "height": 1691,
+          "hash": "LAA]?0NI0L-p9bxWocWC4:a$^jIp"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:e6jmhyr6whp2iiupo3e4kbdm/app.bsky.feed.post/3n4fvpaituc25",
+      "url": "https://bsky.app/profile/tarasmithson.bsky.social/post/3n4fvpaituc25",
+      "created": "2026-12-11T17:20:59.216+00:00",
+      "title": "Juvenile Crimson Rosellas start out mostly olive-green and gradually moult into that…",
+      "text": "Juvenile Crimson Rosellas start out mostly olive-green and gradually moult into that iconic crimson-and-blue suit - this young one is already looking sharp in the Blue Mountains.  ⛰️\uD83E\uDD98 \uD83D\uDC9A\uD83D\uDC99❤️\n\n#ShadesOfBlue #BirdOfTheDay #Nature #Photography #BirdsOfBlueSky",
+      "images": [
+        "2026-12-11_juvenile-crimson-rosellas-start-out-mostly-olive-g_3n4fvpaituc25.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e6jmhyr6whp2iiupo3e4kbdm/bafkreigylkib6imhggsbcu3sr6oy6oiacgcpgr5bkdw4zlypbsqpy5dq3a"
+      ],
+      "handle": "tarasmithson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 4000,
+          "hash": "LYFF+~~C?ayC?E%2xbt4D$R$RPnl"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6xyihaau4crtjdl3j4mfdp7o/app.bsky.feed.post/3n4frjbbiss2p",
+      "url": "https://bsky.app/profile/dwebstersf.bsky.social/post/3n4frjbbiss2p",
+      "created": "2026-12-11T16:06:03.864+00:00",
+      "title": "A common bird all over South America, the Blue-gray Tanager is always a joy to see",
+      "text": "A common bird all over South America, the Blue-gray Tanager is always a joy to see.\n#BirdoftheDay #ShadesOfBlue #birds #birdart #nature",
+      "images": [
+        "2026-12-11_a-common-bird-all-over-south-america-the-blue-gray_3n4frjbbiss2p.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6xyihaau4crtjdl3j4mfdp7o/bafkreibpm4kg2a6okabza6d7jhgzkdtk3ximt5igp4k5zlgburpy3yvyke"
+      ],
+      "handle": "dwebstersf.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2200,
+          "height": 1760,
+          "hash": "L8Bg=5sBTgSj?wo#R*Ri4pjDQ+tT"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:dmzsfmbh2ieyhexwrpq3ud6f/app.bsky.feed.post/3n4fr6susf22e",
+      "url": "https://bsky.app/profile/stevewaycott.bsky.social/post/3n4fr6susf22e",
+      "created": "2026-12-11T16:00:00+00:00",
+      "title": "A Canada Goose gets a running start for takeoff after deciding that the ape with the big…",
+      "text": "A Canada Goose gets a running start for takeoff after deciding that the ape with the big long glass nose has shown a little bit too much interest.\n\nArthurette, #NewBrunswick, Canada\nApril 2026\n\n\uD83D\uDCF8 #birds #photography #nature #wildlife #photography #Nikon #Z9 #Nikkor800pf",
+      "images": [
+        "2026-12-11_a-canada-goose-gets-a-running-start-for-takeoff-af_3n4fr6susf22e.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dmzsfmbh2ieyhexwrpq3ud6f/bafkreiclnpe3l4523j33bsuqvc2xrsaf265kuuhhnqep2av2o6wzpivtg4"
+      ],
+      "handle": "stevewaycott.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2048,
+          "height": 1365,
+          "hash": "LLLz{xD%yE%M%MWBo#oe?wt7D$WB"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n4fluxn7ds2u",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n4fluxn7ds2u",
+      "created": "2026-12-11T14:25:13.958+00:00",
+      "title": "Per Rob: Today's #BirdOfTheDay theme is #GreenBackgrounds, any bird shot with Green in the…",
+      "text": "Per Rob: Today's #BirdOfTheDay theme is #GreenBackgrounds, any bird shot with Green in the background.\nThe Alt theme is #ShadesOfBlue, birds with Blue in their plumage.\n\nGoing with blue plumage with a Steller's Jay! #birds #birdphotography #ECK",
+      "images": [
+        "2026-12-11_per-rob-today-s-birdoftheday-theme-is-greenbackgro_3n4fluxn7ds2u.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreigynwvabemebj7w5dfwwo2ye2xbvhleovj4v5mlcnsx4cvv3pleg4"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 3228,
+          "hash": "LFGS.ZIn_4?a.9kswEH=#hxSW7IT"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n4fi5zjrak2o",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n4fi5zjrak2o",
+      "created": "2026-12-11T13:18:42.975+00:00",
+      "title": "Today’s #HolidayRobin #ForJanet can also fit Rob’s #GreenBackgrounds theme",
+      "text": "Today’s #HolidayRobin #ForJanet can also fit Rob’s #GreenBackgrounds theme. #BirdOfTheDay #birds #robins #birdphotography #backyardbirds #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-11_today-s-holidayrobin-forjanet-can-also-fit-rob-s-g_3n4fi5zjrak2o.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreiffzp7hyq6ucyu5urpor6zosrydf7wl462s2d5ejfyckonic6f32i"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3667,
+          "height": 2444,
+          "hash": "LJG0phkBps%d02oyR*V[5Tt6rGM}"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n4fhtuyk3s2o",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n4fhtuyk3s2o",
+      "created": "2026-12-11T13:13:02.671+00:00",
+      "title": "This tree swallow is excited to give us a two-fer for Rob’s themes of #GreenBackgrounds…",
+      "text": "This tree swallow is excited to give us a two-fer for Rob’s themes of #GreenBackgrounds and #ShadesOfBlue today. #BirdOfTheDay #birds #birdphotography #swallows #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-11_this-tree-swallow-is-excited-to-give-us-a-two-fer_3n4fhtuyk3s2o.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreidt7zti2nk66joascomnlg7i2wt5tp7gjyphxdbav5ftqcisebege"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3254,
+          "height": 2169,
+          "hash": "LALEYvi~~c.2?,V{RVx?I=R%D.%K"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n4fhgtja2c2o",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n4fhgtja2c2o",
+      "created": "2026-12-11T13:05:44.897+00:00",
+      "title": "This tufted titmouse says #GreenBackgrounds really shoe off its profile",
+      "text": "This tufted titmouse says #GreenBackgrounds really shoe off its profile. #BirdOfTheDay #birds #titmouse #backyardbirds #birdphotography #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-11_this-tufted-titmouse-says-greenbackgrounds-really_3n4fhgtja2c2o.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreic7sgknvdl346gv4nsqjp6oi5ty22daqbzd6phsbb3bkfsahna2ay"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3705,
+          "height": 3209,
+          "hash": "LCED06?0V=x?BzrvRP%L4,O-x^xa"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n4fbbyioos2f",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n4fbbyioos2f",
+      "created": "2026-12-11T11:15:39.919+00:00",
+      "title": "Identification challenge",
+      "text": "Identification challenge. One of these is a female Spanish Sparrow and the other is a female House Sparrow. Most books say they cannot be separated in female plumage. Can you see the subtle differences? #birds #birdphotography #birding #naturephotography #Alicante",
+      "images": [
+        "2026-12-11_identification-challenge_3n4fbbyioos2f.jpg",
+        "2026-12-11_identification-challenge_3n4fbbyioos2f_2.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreia6nlmevy43wcdfphgzjl4swug4m5pwcfzqh2ll2rqof4skrntxge",
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreibmqwj6ikcre5gzsgblwgiwjaeasgrot5gtkflagxpaue3seiaklu"
+      ],
+      "handle": "markbirdingpinoso.bsky.social",
+      "imageMeta": [
+        {
+          "width": 679,
+          "height": 976,
+          "hash": "TeHzCxtRyZcHbxV@yYemQ,SjaJo#"
+        },
+        {
+          "width": 964,
+          "height": 1392,
+          "hash": "TIPZo#I9%N~qaead?wWA8^%2V?-="
+        }
+      ]
+    },
     {
       "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n4ew4evfo22f",
       "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n4ew4evfo22f",
