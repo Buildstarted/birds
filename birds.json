@@ -1,20 +1,426 @@
 {
   "accounts": {
-    "elnopower.bsky.social": "2026-12-16T05:02:48.54+00:00",
-    "jocelynanderson.bsky.social": "2026-12-16T00:24:21.279+00:00",
-    "stevewaycott.bsky.social": "2026-12-15T16:00:00+00:00",
-    "mikemelton.bsky.social": "2026-12-16T02:56:48.53+00:00",
-    "swede1952.bsky.social": "2026-12-15T21:43:44.445+00:00",
+    "elnopower.bsky.social": "2026-12-17T05:33:32.308+00:00",
+    "jocelynanderson.bsky.social": "2026-12-16T23:59:23.272+00:00",
+    "stevewaycott.bsky.social": "2026-12-16T16:00:00+00:00",
+    "mikemelton.bsky.social": "2026-12-17T01:27:21.986+00:00",
+    "swede1952.bsky.social": "2026-12-16T19:22:58.105+00:00",
     "tarasmithson.bsky.social": "2026-12-11T17:20:59.216+00:00",
     "pamkeenwilliams.bsky.social": "2026-12-09T00:50:49.265+00:00",
-    "markbirdingpinoso.bsky.social": "2026-12-16T07:26:15.39+00:00",
-    "lorichirp.bsky.social": "2026-12-16T01:49:33.291+00:00",
+    "markbirdingpinoso.bsky.social": "2026-12-17T07:18:47.158+00:00",
+    "lorichirp.bsky.social": "2026-12-17T02:15:46.451+00:00",
     "one-hashtag-birds.bsky.social": "2026-12-15T12:00:06+00:00",
-    "steddybirds.bsky.social": "2026-12-15T17:20:07.293+00:00",
-    "dwebstersf.bsky.social": "2026-12-15T14:33:24.575+00:00",
-    "leo-in-merimbula.bsky.social": "2026-12-15T08:07:38.806+00:00"
+    "steddybirds.bsky.social": "2026-12-16T18:46:56.801+00:00",
+    "dwebstersf.bsky.social": "2026-12-16T16:10:11.824+00:00",
+    "leo-in-merimbula.bsky.social": "2026-12-17T07:30:56.529+00:00"
   },
   "posts": [
+    {
+      "uri": "at://did:plc:qs5j7nbwnd3d5ewx3co2qrgu/app.bsky.feed.post/3n4txjoivkc25",
+      "url": "https://bsky.app/profile/leo-in-merimbula.bsky.social/post/3n4txjoivkc25",
+      "created": "2026-12-17T07:30:56.529+00:00",
+      "title": "Black Swan cygnet in a contemplative mood",
+      "text": "Black Swan cygnet in a contemplative mood. #BirdOfTheDay #birds #WildOz",
+      "images": [
+        "2026-12-17_black-swan-cygnet-in-a-contemplative-mood_3n4txjoivkc25.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qs5j7nbwnd3d5ewx3co2qrgu/bafkreidjml7vc5frg7ekq763njgriuxmztvkwrjtpduli7p7w3yznyk4ke"
+      ],
+      "handle": "leo-in-merimbula.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1024,
+          "height": 682,
+          "hash": "LEBM_N-=00M{WARjofxu4nIU%Mxu"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n4twtww6as2d",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n4twtww6as2d",
+      "created": "2026-12-17T07:18:47.158+00:00",
+      "title": "My #birdoftheday #adorablebirds has to be the Masked Laughingthrush",
+      "text": "My #birdoftheday #adorablebirds has to be the Masked Laughingthrush. These beautiful birds are very social and chatter away to each other. Hong Kong. #birds #birdphotography #naturephotography",
+      "images": [
+        "2026-12-17_my-birdoftheday-adorablebirds-has-to-be-the-masked_3n4twtww6as2d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreieohk5viwxsadzbhm5fjyi3wvnu652nmovujfnr6v7c4p2cgh75qm"
+      ],
+      "handle": "markbirdingpinoso.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2537,
+          "height": 3920,
+          "hash": "THKwa,%#]$}qShi^x^X9JAivoIbb"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n4tp7z32qs2d",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n4tp7z32qs2d",
+      "created": "2026-12-17T05:02:22.128+00:00",
+      "title": "Who doesn’t love a Ruddy Turnstone",
+      "text": "Who doesn’t love a Ruddy Turnstone? Such characterful waders. Taken on the coast near Santa Pola. #birds #birdphotography #birding #naturephotography #Alicante",
+      "images": [
+        "2026-12-17_who-doesn-t-love-a-ruddy-turnstone_3n4tp7z32qs2d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreihqbtnfd6adm5ehejw266k7gi32vl524kcjytpfq5aooqysukjpy4"
+      ],
+      "handle": "markbirdingpinoso.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2734,
+          "height": 2124,
+          "hash": "LHLDiD%LsR^j$$tR-poe~UR*E2Rj"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:twu4iqyasazfles5q5ci2dz3/app.bsky.feed.post/3n4td7kjuvk22",
+      "url": "https://bsky.app/profile/mikemelton.bsky.social/post/3n4td7kjuvk22",
+      "created": "2026-12-17T01:27:21.986+00:00",
+      "title": "Bare-throated Tiger-Heron #CostaRica",
+      "text": "Bare-throated Tiger-Heron #CostaRica\n\n#birds #herons #nature",
+      "images": [
+        "2026-12-17_bare-throated-tiger-heron-costarica_3n4td7kjuvk22.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:twu4iqyasazfles5q5ci2dz3/bafkreierqo2kxnxnrfub7r3an3l7s2rccbl4qnojbr7jnvnqyy2l6jgpna"
+      ],
+      "handle": "mikemelton.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1728,
+          "height": 2160,
+          "hash": "TGKA=N%0.3M{xts,0zjItQa6V^t6"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n4t6caeoi222",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n4t6caeoi222",
+      "created": "2026-12-16T23:59:23.272+00:00",
+      "title": "A Red-tailed Hawk doing a floof",
+      "text": "A Red-tailed Hawk doing a floof. When raptors fluff and shake their feathers, it's called \"rousing\" and is usually a sign that the bird is relaxed.",
+      "images": [
+        "2026-12-16_a-red-tailed-hawk-doing-a-floof_3n4t6caeoi222.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreibowtnxooidpeomvwwbrnhf3rb7wmqhcn5yphbiti6ifx2ibfysei"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2467,
+          "height": 3955,
+          "hash": "TEJRN[9Fpe_3R%D$.AjZw[-=%g%M"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4t4ppdgt22x",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4t4ppdgt22x",
+      "created": "2026-12-16T23:31:07.694+00:00",
+      "title": "Striolated Manakin",
+      "text": "Striolated Manakin \n\n It is found in west and north west Amazonia.\n\nChunky little, short-tailed bird of lowland & foothill forest. Male is distinctive with bright red crown & bold white stripes on reddish belly. Female lacks red crown but shows faint streaking on sides.\n\n\uD83D\uDCF8: @luis_miguel_constantino",
+      "images": [
+        "2026-12-16_striolated-manakin_3n4t4ppdgt22x.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreiawkjesv6gg2kk5hagskyfxtiyv4gvb7w2ehru737rsgtc5r35zky"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1080,
+          "hash": "LKGchrXNF=x]~UxZI;tRP4%eiyRB"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4t4jco4p22x",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4t4jco4p22x",
+      "created": "2026-12-16T23:27:33.087+00:00",
+      "title": "Guianan Cock-of-the-rock",
+      "text": "Guianan Cock-of-the-rock. \nOne of the birds I had dreamed of photographing for years, and I finally made it happen on my most recent trip to Meta, Colombia. \nAnother dream come true!\n\uD83D\uDCF7 Javier Zurita \n\nSony A7R6 + Sony 600mm l F4 l 1/400 l ISO 3200",
+      "images": [
+        "2026-12-16_guianan-cock-of-the-rock_3n4t4jco4p22x.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreibb64j3ogk26jle6f6szeubyiiw5a6p63iourctgpmdqv23vaoptm"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3199,
+          "height": 4000,
+          "hash": "TaF~T}VXEf_NjDM{O@NFwJS~Rjr?"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4t4egq3zs2x",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4t4egq3zs2x",
+      "created": "2026-12-16T23:24:49.58+00:00",
+      "title": "Fischer's Turaco (Tauraco fischeri)",
+      "text": "Fischer's Turaco (Tauraco fischeri) by Doug Janson. This turaco is found in Coastal East Africa, including Kenya, Somalia, and Tanzania.",
+      "images": [
+        "2026-12-16_fischer-s-turaco-tauraco-fischeri_3n4t4egq3zs2x.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreifft4pazkiupa7k2mehtjqbolxswcya7okjtjrqztmmdfkt4larnq"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1520,
+          "hash": "TCE:huqyt6x+RPIB_MrxRS$nR}Mx"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4t4df3a322x",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4t4df3a322x",
+      "created": "2026-12-16T23:24:14.292+00:00",
+      "title": "Carmine Bee-eater",
+      "text": "Carmine Bee-eater\n\nA large, spectacular, slender, carmine-pink-and-teal-blue bee-eater with a long pointed tail, black bill, and black facial mask. The immature is duller and shorter-tailed. It gathers in large groups that often attend bush fires.\n\n\uD83D\uDCF8: @jorendejager",
+      "images": [
+        "2026-12-16_carmine-bee-eater_3n4t4df3a322x.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreic2c23b5zw5sbayjamlgv7jq5lnjipyxyps4kggzdfg76l3gq7elq"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1200,
+          "height": 1600,
+          "hash": "TuFhkit7M{0MWBtQ-:bHRjRioeoz"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4t47by5v22x",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4t47by5v22x",
+      "created": "2026-12-16T23:21:56.82+00:00",
+      "title": "Bronze-winged Jacana",
+      "text": "Bronze-winged Jacana\n\n  found across SE Asia.   It forages on lilies and other floating aquatic vegetation, using its long feet and legs for balance. The sexes are alike but females are slightly larger and are polyandrous, maintaining a harem of males during the breeding.\n\n\uD83D\uDCF8: Rajesh Chaube.",
+      "images": [
+        "2026-12-16_bronze-winged-jacana_3n4t47by5v22x.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreifkalaz3xiahjxpetjoiiguefmblz52fy56zumfyzjihy7rsnhhji"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1260,
+          "hash": "TIHBYS0T9?^kSLELIvxpIp--IqNH"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n4szmabdtk2h",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n4szmabdtk2h",
+      "created": "2026-12-16T22:35:30.002+00:00",
+      "title": "A female Pileated Woodpecker brushing against a tree as she comes in for a landing",
+      "text": "A female Pileated Woodpecker brushing against a tree as she comes in for a landing.",
+      "images": [
+        "2026-12-16_a-female-pileated-woodpecker-brushing-against-a-tr_3n4szmabdtk2h.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreifdl745dpkq4sumtlgfrolpoihgnsyfmh6rxpy6snyrhuk5lwhkw4"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2418,
+          "height": 2752,
+          "hash": "T8ECUj~q~U9at6s:R-NHNHo#t7WW"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:mqqstj5yzs6bgj52qc3hujdo/app.bsky.feed.post/3n4sotxj2pc22",
+      "url": "https://bsky.app/profile/swede1952.bsky.social/post/3n4sotxj2pc22",
+      "created": "2026-12-16T19:22:58.105+00:00",
+      "title": "Between Night and Day",
+      "text": "Between Night and Day\n\nThere is something visually captivating about the way a camera lens captures the light at dawn.  ...\n\n1/2\n\n#photo #photography #photographer #photographylovers #wildlife #nature #bird #birds #birding #birdwatching #birdphotography #silhouettes #heron #greatblueheron #light",
+      "images": [
+        "2026-12-16_between-night-and-day_3n4sotxj2pc22.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mqqstj5yzs6bgj52qc3hujdo/bafkreigzerjm3acvndylpjeyqajewtyccnyne72zjofzwklbvz6cklnl6i"
+      ],
+      "handle": "swede1952.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1060,
+          "height": 707,
+          "hash": "LJIXB9xuD*%0A_$%slR+0iI=R*a}"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n4smtkdqw225",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n4smtkdqw225",
+      "created": "2026-12-16T18:46:56.801+00:00",
+      "title": "The shadow knows",
+      "text": "The shadow knows! Here’s another sharp-looking #HolidayRobin to add to the series. #ForJanet #birds #robins #backyardbirds #birdphotography #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-16_the-shadow-knows_3n4smtkdqw225.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreie222xg2nwjz6bp6osjb27l7vy4h6wu6gq2vm2jequju7vke7hjbq"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2289,
+          "height": 2659,
+          "hash": "TGK1zV?d_M^-ImafXTxtIAM{M|jX"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6xyihaau4crtjdl3j4mfdp7o/app.bsky.feed.post/3n4se3b2fas2d",
+      "url": "https://bsky.app/profile/dwebstersf.bsky.social/post/3n4se3b2fas2d",
+      "created": "2026-12-16T16:10:11.824+00:00",
+      "title": "Pileated Woodpeckers are the largest woodpeckers in the US, and the third largest in the…",
+      "text": "Pileated Woodpeckers are the largest woodpeckers in the US, and the third largest in the world. Always fun to see one!\n#BirdoftheDay #Crests&Tufts #birds #woodpeckers #nature",
+      "images": [
+        "2026-12-16_pileated-woodpeckers-are-the-largest-woodpeckers-i_3n4se3b2fas2d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6xyihaau4crtjdl3j4mfdp7o/bafkreidxbkv5v6gzk5rmv4ej6h7jkkvsvlfd64vj3t6lloqs5rrll3frsm"
+      ],
+      "handle": "dwebstersf.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1600,
+          "height": 2000,
+          "hash": "TQGu]X_Hxt.6ofWBk7V]D+t5fkRk"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:dmzsfmbh2ieyhexwrpq3ud6f/app.bsky.feed.post/3n4sdjdm23a2b",
+      "url": "https://bsky.app/profile/stevewaycott.bsky.social/post/3n4sdjdm23a2b",
+      "created": "2026-12-16T16:00:00+00:00",
+      "title": "A female Bufflehead enjoying the bright sunshine on a fine December day",
+      "text": "A female Bufflehead enjoying the bright sunshine on a fine December day. Many of these ducks spend the winter in the ice free coastal waters of the #BayOfFundy.\n\nDipper Harbour, #NewBrunswick, Canada\nDecember 2026\n\n\uD83D\uDCF7 #birds #marinelife #BUFF #nature #wildlife #photography #Nikon #Z9 #Nikkor800pf",
+      "images": [
+        "2026-12-16_a-female-bufflehead-enjoying-the-bright-sunshine-o_3n4sdjdm23a2b.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dmzsfmbh2ieyhexwrpq3ud6f/bafkreifwhfwmgjwjzhhtnzqgdcsvfuchaksnxodsxodyukl4knstj3di4y"
+      ],
+      "handle": "stevewaycott.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2048,
+          "height": 1152,
+          "hash": "LCC@gX?ct7b{.ToJW=R%D%tSROVr"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n4s5kn4hzk2d",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n4s5kn4hzk2d",
+      "created": "2026-12-16T14:13:31.591+00:00",
+      "title": "Per Atlantic Birding: Today’s #BirdOfTheDay theme is",
+      "text": "Per Atlantic Birding: Today’s #BirdOfTheDay theme is:\n\n#Crests&Tufts; any bird with a crest or tuft on its head\n\nAlt. is #Green; any bird with green in its plumage\n\nI'm going with my favourite crest, a male Hooded Merganser! #birds #birdphotography #ECK",
+      "images": [
+        "2026-12-16_per-atlantic-birding-today-s-birdoftheday-theme-is_3n4s5kn4hzk2d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreihbpc7zotphv3crlar6lfww3cxn6ubpjhlu4rhlieblvdl2t4uoai"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 2818,
+          "hash": "LDIOFBNf?ZX9RO01IU_2aM?bbwoz"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n4rweddrk22q",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n4rweddrk22q",
+      "created": "2026-12-16T12:04:43.829+00:00",
+      "title": "The northern cardinal, female and male, fits nicely into the #Crests&Tufts theme",
+      "text": "The northern cardinal, female and male, fits nicely into the #Crests&Tufts theme. #BirdOfTheDay #birds #cardinals #backyardbirds #birdphotography #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-16_the-northern-cardinal-female-and-male-fits-nicely_3n4rweddrk22q.jpg",
+        "2026-12-16_the-northern-cardinal-female-and-male-fits-nicely_3n4rweddrk22q_2.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreibt6tdz7u3visaggwucc6fg7uhjb3jmmqdjw65zbmchff3u4f72qe",
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreidwctqrtbagdj7g5raq5kxzvxqwe24yf6bb3bkuhogakkkuyt6g54"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2314,
+          "height": 2569,
+          "hash": "TKEML7#60JThD$ITPDITv|xs-U$*"
+        },
+        {
+          "width": 3017,
+          "height": 3091,
+          "hash": "TmJHK^-:KI_4xuRjt-n-e9%MSdWB"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n4rt56llvs2p",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n4rt56llvs2p",
+      "created": "2026-12-16T11:07:02.738+00:00",
+      "title": "I absolutely have to include this tufted titmouse for today’s #Crests&Tufts theme from…",
+      "text": "I absolutely have to include this tufted titmouse for today’s #Crests&Tufts theme from Atlantic Birding. #BirdOfTheDay #birds #titmouse #backyardbirds #birdphotography #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-16_i-absolutely-have-to-include-this-tufted-titmouse_3n4rt56llvs2p.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreighl2vs7av4kxrh7dkv6h6knl4tdyqhyyepizz5p4alikfoq5kegu"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2654,
+          "height": 3045,
+          "hash": "T9ATl%tg0J4VR6kCIS%M_3MxfSXQ"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:qs5j7nbwnd3d5ewx3co2qrgu/app.bsky.feed.post/3n4rpdnyi3c2s",
+      "url": "https://bsky.app/profile/leo-in-merimbula.bsky.social/post/3n4rpdnyi3c2s",
+      "created": "2026-12-16T09:59:05.253+00:00",
+      "title": "Gang-gang Cockatoo feeding on hawthorn berries",
+      "text": "Gang-gang Cockatoo feeding on hawthorn berries. #BirdOfTheDay #birds #WildOz",
+      "images": [
+        "2026-12-16_gang-gang-cockatoo-feeding-on-hawthorn-berries_3n4rpdnyi3c2s.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qs5j7nbwnd3d5ewx3co2qrgu/bafkreibojusdbqtzwq7xr6id7ih2h5fw3u7xdvpxuynslr37ybqomvvjv4"
+      ],
+      "handle": "leo-in-merimbula.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1024,
+          "height": 683,
+          "hash": "LFF~HlH[GuO*vgocFvIU0dxtv~nl"
+        }
+      ]
+    },
     {
       "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n4rgsewolc2r",
       "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n4rgsewolc2r",
