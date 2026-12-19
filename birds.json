@@ -1,20 +1,356 @@
 {
   "accounts": {
-    "elnopower.bsky.social": "2026-12-18T03:08:19.909+00:00",
-    "jocelynanderson.bsky.social": "2026-12-17T23:35:09.35+00:00",
-    "stevewaycott.bsky.social": "2026-12-17T16:00:00+00:00",
+    "elnopower.bsky.social": "2026-12-18T23:01:47.373+00:00",
+    "jocelynanderson.bsky.social": "2026-12-19T00:02:25.869+00:00",
+    "stevewaycott.bsky.social": "2026-12-18T16:00:00+00:00",
     "mikemelton.bsky.social": "2026-12-17T01:27:21.986+00:00",
-    "swede1952.bsky.social": "2026-12-17T21:10:43.37+00:00",
+    "swede1952.bsky.social": "2026-12-18T19:14:12.105+00:00",
     "tarasmithson.bsky.social": "2026-12-18T07:28:14.727+00:00",
     "pamkeenwilliams.bsky.social": "2026-12-09T00:50:49.265+00:00",
     "markbirdingpinoso.bsky.social": "2026-12-18T07:22:34.629+00:00",
-    "lorichirp.bsky.social": "2026-12-18T02:11:18.491+00:00",
+    "lorichirp.bsky.social": "2026-12-19T02:41:03.125+00:00",
     "one-hashtag-birds.bsky.social": "2026-12-15T12:00:06+00:00",
-    "steddybirds.bsky.social": "2026-12-17T19:22:57.68+00:00",
+    "steddybirds.bsky.social": "2026-12-18T23:40:08.283+00:00",
     "dwebstersf.bsky.social": "2026-12-17T16:11:30.101+00:00",
-    "leo-in-merimbula.bsky.social": "2026-12-18T07:02:23.569+00:00"
+    "leo-in-merimbula.bsky.social": "2026-12-19T07:10:48.46+00:00"
   },
   "posts": [
+    {
+      "uri": "at://did:plc:qs5j7nbwnd3d5ewx3co2qrgu/app.bsky.feed.post/3n4yxdjcxqc2v",
+      "url": "https://bsky.app/profile/leo-in-merimbula.bsky.social/post/3n4yxdjcxqc2v",
+      "created": "2026-12-19T07:10:48.46+00:00",
+      "title": "Rainbow Bee-eater",
+      "text": "Rainbow Bee-eater. #BirdOfTheDay #birds #WildOz",
+      "images": [
+        "2026-12-19_rainbow-bee-eater_3n4yxdjcxqc2v.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qs5j7nbwnd3d5ewx3co2qrgu/bafkreicjjkshaudsp3b4nvnkwonjpkoy35spsaw2ayshdx53r63cxbdrqe"
+      ],
+      "handle": "leo-in-merimbula.bsky.social",
+      "imageMeta": [
+        {
+          "width": 800,
+          "height": 652,
+          "hash": "LCJkGo_MNL%3I*V?tQNHtPxut5NF"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n4y7fjgykk2u",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n4y7fjgykk2u",
+      "created": "2026-12-19T00:02:25.869+00:00",
+      "title": "A curious male Red-bellied Woodpecker",
+      "text": "A curious male Red-bellied Woodpecker.",
+      "images": [
+        "2026-12-19_a-curious-male-red-bellied-woodpecker_3n4y7fjgykk2u.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreia6giqudc3ejhckpoyo5unbzdag5doehv3p5lc5ltp3bh5ct6gw2y"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3474,
+          "height": 3853,
+          "hash": "TNLNSwMHrU-=xaIo%iM{R3o$V?oe"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n4y65nsbuc27",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n4y65nsbuc27",
+      "created": "2026-12-18T23:40:08.283+00:00",
+      "title": "Perhaps this #HolidayRobin is contemplating another year coming to an end",
+      "text": "Perhaps this #HolidayRobin is contemplating another year coming to an end. #ForJanet #birds #robins #backyardbirds #birdphotography #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-18_perhaps-this-holidayrobin-is-contemplating-another_3n4y65nsbuc27.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreidbjoa2dih52l7rjbr6iywejhdbqdnhcqtswqdq7omtg5mfccdzry"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2473,
+          "height": 1648,
+          "hash": "LAE|6Ss5?]o{9sxw4:X8J|R$$f%L"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4y3z3i2hk26",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4y3z3i2hk26",
+      "created": "2026-12-18T23:01:47.373+00:00",
+      "title": "The underside of an owl's feet mid-flight, taken by Michelle Blackmore in Glastonbury…",
+      "text": "The underside of an owl's feet mid-flight, taken by Michelle Blackmore in Glastonbury, England.  Rough, pebbly bumps covering the soles of the owl's feet are called spicules. They act like built-in non-slip treads, helping the owl securely grip slippery or struggling prey.",
+      "images": [
+        "2026-12-18_the-underside-of-an-owl-s-feet-mid-flight-taken-by_3n4y3z3i2hk26.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreiddpa5pufjkmaeqcbcz6mtu7h5giwjqyjv42awrkukuuj4xjenxaq"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 803,
+          "height": 1205,
+          "hash": "TgDADjXqT2XFXBW?R.RPi^R:j=ob"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4y3bbmlv226",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4y3bbmlv226",
+      "created": "2026-12-18T22:48:28.508+00:00",
+      "title": "Turquoise Parrot",
+      "text": "Turquoise Parrot\n\n Native to Eastern Australia, from southeastern Queensland, through New South Wales and into North-Eastern Victoria.\n\nBrightly colored small parrot. Typically occurs in fringe habitats: favors grassy areas near forest edges where small groups feed on the ground.\n\n\uD83D\uDCF7: Rob Solic",
+      "images": [
+        "2026-12-18_turquoise-parrot_3n4y3bbmlv226.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreiexa3ezdjptex67mjmgnezqcmduhvpy3js2akdmhgvt65wjpgrwzm"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1332,
+          "hash": "TAC?lo~X-oxTR#IB4:axbbIFN1%e"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4y355y52k26",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4y355y52k26",
+      "created": "2026-12-18T22:46:10.474+00:00",
+      "title": "Bluethroat",
+      "text": "Bluethroat \n\nIt is a migratory insectivorous species breeding in wet birch wood or bushy swamp in Europe and across the Palearctic with a foothold in western Alaska. It nests in tussocks or low in dense bushes. It winters in the Iberian Peninsula, the northern half of Africa.\n\n\uD83D\uDCF7: Bogomolov PL.",
+      "images": [
+        "2026-12-18_bluethroat_3n4y355y52k26.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreifiggpwdegygq5hkrqhvenyhhq5kvxk3gvpsywcskqqfri67mizbm"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 960,
+          "height": 924,
+          "hash": "LGG]B1??GiXx^,M#kAM_EQxZ%2In"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4y2y3qcf226",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4y2y3qcf226",
+      "created": "2026-12-18T22:43:20.347+00:00",
+      "title": "Bornean Banded Pitta",
+      "text": "Bornean Banded Pitta\n\n   Egg-yolk-yellow eyebrow, black mask, coffee-brown back, & finely barred underparts. Male has a yellow throat, black crown, & indigo belly patch. Inhabits hill & lowland  forests, where it seems to favor dry ridges, hilltops, and limestone areas. \n\n\uD83D\uDCF7: @hyjgoesbirding",
+      "images": [
+        "2026-12-18_bornean-banded-pitta_3n4y2y3qcf226.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreihtkanf2ifbhqxna7djbg3oxan2wnp7tgafxhfsqc2ixwut6pxalq"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1345,
+          "hash": "TMGlIuwNNx~WIUM|_NR+V=xwbJng"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4y2myidxs26",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4y2myidxs26",
+      "created": "2026-12-18T22:37:07.842+00:00",
+      "title": "Masked Flowerpiercer",
+      "text": "Masked Flowerpiercer\n\n It is found in humid montane forest and scrub in Venezuela, Colombia, Ecuador, Peru and Bolivia. Flowerpiercers got their name from the fact that they have a sharp hook on the tip of their upper mandible which they use to slice open the base of flowers.\n\n\uD83D\uDCF8: @ybird.cl",
+      "images": [
+        "2026-12-18_masked-flowerpiercer_3n4y2myidxs26.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreihyto6v5j5xo26t675zy7vuyyghqfkytjhyn6jxbaofjzbpzxucnu"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1061,
+          "hash": "L5CjqI5F%C~GR%=@noEzIX?RoyDu"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4y2jzy5kk26",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4y2jzy5kk26",
+      "created": "2026-12-18T22:35:28.745+00:00",
+      "title": "Tomtit",
+      "text": "Tomtit.\n\n It is endemic to the islands of New Zealand, ranging across the main islands as well as several of the outlying islands.\n\nSmall forest bird with distinct large head and short tail.\n\n\uD83D\uDCF7: @mikullashbee",
+      "images": [
+        "2026-12-18_tomtit_3n4y2jzy5kk26.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreiddpfjzynhlumqhh4v7tvupoqqapks6zefrw4x23tiy7jvkiqa7dm"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1060,
+          "hash": "L7FrhS==4Ttn4mt7xvIUZ~M{tQxV"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4y2fvffy226",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4y2fvffy226",
+      "created": "2026-12-18T22:33:09.721+00:00",
+      "title": "Goldcrest (Regulus regulus)",
+      "text": "Goldcrest (Regulus regulus) by Jan Wittmer / Nikon Comedy Wildlife Awards",
+      "images": [
+        "2026-12-18_goldcrest-regulus-regulus_3n4y2fvffy226.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreigxzht5zorac6p3yf3whfzt3mzui6dvumicn5lotex2g2fj2gck3i"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 720,
+          "hash": "LIM$Vk?F~Vt8eRRkWCRkI]R-9as,"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n4y2enixcc26",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n4y2enixcc26",
+      "created": "2026-12-18T22:32:27.888+00:00",
+      "title": "European Bee-eater",
+      "text": "European Bee-eater \n\n A dazzling bird with bright golden-yellow, turquoise, green, and chestnut feathers.\n\n Feeds mainly on bees, wasps, dragonflies, and other flying insects.\nRemoves any stingers before eating.\n\n Europe, Africa, and parts of Asia.",
+      "images": [
+        "2026-12-18_european-bee-eater_3n4y2enixcc26.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreidlm56qji34n4z7qbqs3ifbgajldnq4cjjbywzrncl5kd2a47jove"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "hash": "TAFPD;_Jcq-VxvOG0ht8-DKltP}?"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n4xyla5ecs2v",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n4xyla5ecs2v",
+      "created": "2026-12-18T22:00:21.263+00:00",
+      "title": "A Tufted Titmouse perched on a snow-covered Eastern Red Cedar",
+      "text": "A Tufted Titmouse perched on a snow-covered Eastern Red Cedar.",
+      "images": [
+        "2026-12-18_a-tufted-titmouse-perched-on-a-snow-covered-easter_3n4xyla5ecs2v.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreiearn3ni4d22oevwaahvgb24aa2getgose6ongtvu3gjssozo3hjy"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 3297,
+          "hash": "LHN,;^D%%h-;Mxt7ofRj00azMwx]"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:mqqstj5yzs6bgj52qc3hujdo/app.bsky.feed.post/3n4xpc4sctc2f",
+      "url": "https://bsky.app/profile/swede1952.bsky.social/post/3n4xpc4sctc2f",
+      "created": "2026-12-18T19:14:12.105+00:00",
+      "title": "Breakfast or Baggage",
+      "text": "Breakfast or Baggage?\n\nThis royal tern was flying along a Mississippi beach with something dangling from its slightly open bill.  ...\n\n1/2\n\n#photo #photography #photographer #photographylovers #wildlife #nature #bird #birds #birding #birdwatching #birdphotography #shorebirds #royaltern",
+      "images": [
+        "2026-12-18_breakfast-or-baggage_3n4xpc4sctc2f.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mqqstj5yzs6bgj52qc3hujdo/bafkreiexob2acmta3wb4ayvduhpo7i3goptfgh34fej5uazf5r4vuvl2um"
+      ],
+      "handle": "swede1952.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1101,
+          "height": 681,
+          "hash": "LDRM6r$$^+~W9dNct7Rk_3xv9ZIV"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n4x6kdryls2r",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n4x6kdryls2r",
+      "created": "2026-12-18T14:14:34.252+00:00",
+      "title": "Via Rob: It's Alan's #BirdOfTheDay today and his theme is #LMNO, any bird whose official…",
+      "text": "Via Rob: It's Alan's #BirdOfTheDay today and his theme is #LMNO, any bird whose official name begins with one of those letters.\nThe Alt theme is #Red, any bird with Red on it.\n\nA male Northern Shoveler preening! #birds #birdphotography #ECK",
+      "images": [
+        "2026-12-18_via-rob-it-s-alan-s-birdoftheday-today-and-his-the_3n4x6kdryls2r.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreie36w7cayjqlmjf4lg3hn2hh2dragzmdq7gijb3tzzeghlrjj424e"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3049,
+          "height": 2259,
+          "hash": "LICQ}mjFk[yFH;kCaJV@D$kDiuV?"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n4x3jhe7rk2x",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n4x3jhe7rk2x",
+      "created": "2026-12-18T13:20:23.219+00:00",
+      "title": "This oystercatcher isn’t quite camouflaged on the rocky shore with its #Red bill and eyes…",
+      "text": "This oystercatcher isn’t quite camouflaged on the rocky shore with its #Red bill and eyes, but it does meet both #BirdOfTheDay themes. #LMNO #birds #shorebirds #birdphotography #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-18_this-oystercatcher-isn-t-quite-camouflaged-on-the_3n4x3jhe7rk2x.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreibi2myjnprmwyuf3egff5zplhfwmwlfag72ewvceguql5gea6otpu"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2749,
+          "height": 1832,
+          "hash": "L7I#DS%2~V^*D$Rj%MjZIAt7D*IU"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n4x37cgp322x",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n4x37cgp322x",
+      "created": "2026-12-18T13:14:42.507+00:00",
+      "title": "A nuthatch poses in profile for Rob’s #LMNO theme today",
+      "text": "A nuthatch poses in profile for Rob’s #LMNO theme today. #BirdOfTheDay #birds #backyardbirds #nuthatches #birdphotography #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-18_a-nuthatch-poses-in-profile-for-rob-s-lmno-theme-t_3n4x37cgp322x.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreid63vsfungda2ht2xswrps66ov5kxktoxd76sazpxbypxer4fjrwi"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 2666,
+          "hash": "LIDSm*v_Z}-;Vt$+jYNG8^?Hx^In"
+        }
+      ]
+    },
     {
       "uri": "at://did:plc:e6jmhyr6whp2iiupo3e4kbdm/app.bsky.feed.post/3n4whtrnssk2e",
       "url": "https://bsky.app/profile/tarasmithson.bsky.social/post/3n4whtrnssk2e",
