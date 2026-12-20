@@ -1,20 +1,524 @@
 {
   "accounts": {
-    "elnopower.bsky.social": "2026-12-18T23:01:47.373+00:00",
-    "jocelynanderson.bsky.social": "2026-12-19T00:02:25.869+00:00",
-    "stevewaycott.bsky.social": "2026-12-18T16:00:00+00:00",
-    "mikemelton.bsky.social": "2026-12-17T01:27:21.986+00:00",
-    "swede1952.bsky.social": "2026-12-18T19:14:12.105+00:00",
-    "tarasmithson.bsky.social": "2026-12-18T07:28:14.727+00:00",
+    "elnopower.bsky.social": "2026-12-20T00:22:54.806+00:00",
+    "jocelynanderson.bsky.social": "2026-12-19T22:21:53.699+00:00",
+    "stevewaycott.bsky.social": "2026-12-19T14:19:10.712+00:00",
+    "mikemelton.bsky.social": "2026-12-20T01:56:15.954+00:00",
+    "swede1952.bsky.social": "2026-12-19T22:37:32.827+00:00",
+    "tarasmithson.bsky.social": "2026-12-19T09:48:59.263+00:00",
     "pamkeenwilliams.bsky.social": "2026-12-09T00:50:49.265+00:00",
-    "markbirdingpinoso.bsky.social": "2026-12-18T07:22:34.629+00:00",
-    "lorichirp.bsky.social": "2026-12-19T02:41:03.125+00:00",
+    "markbirdingpinoso.bsky.social": "2026-12-20T07:19:36.914+00:00",
+    "lorichirp.bsky.social": "2026-12-20T02:52:54.112+00:00",
     "one-hashtag-birds.bsky.social": "2026-12-15T12:00:06+00:00",
-    "steddybirds.bsky.social": "2026-12-18T23:40:08.283+00:00",
+    "steddybirds.bsky.social": "2026-12-19T22:17:15.362+00:00",
     "dwebstersf.bsky.social": "2026-12-17T16:11:30.101+00:00",
-    "leo-in-merimbula.bsky.social": "2026-12-19T07:10:48.46+00:00"
+    "leo-in-merimbula.bsky.social": "2026-12-20T07:27:23.89+00:00"
   },
   "posts": [
+    {
+      "uri": "at://did:plc:qs5j7nbwnd3d5ewx3co2qrgu/app.bsky.feed.post/3n53iq43wbk2s",
+      "url": "https://bsky.app/profile/leo-in-merimbula.bsky.social/post/3n53iq43wbk2s",
+      "created": "2026-12-20T07:27:23.89+00:00",
+      "title": "Sooty Terns at sunrise on Lord Howe Island",
+      "text": "Sooty Terns at sunrise on Lord Howe Island. #SuperSeabirdSunday #BirdOfTheDay #seabirds #WildOz",
+      "images": [
+        "2026-12-20_sooty-terns-at-sunrise-on-lord-howe-island_3n53iq43wbk2s.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qs5j7nbwnd3d5ewx3co2qrgu/bafkreig3ywazvgsgoty2gsexztqz4mk4tgglszfm73lbxfa4wb26cxstxa"
+      ],
+      "handle": "leo-in-merimbula.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1800,
+          "height": 1200,
+          "hash": "LbQ7LuwbM{xZj0f6WVjb1PR+S3WX"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n53ic6qxys24",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n53ic6qxys24",
+      "created": "2026-12-20T07:19:36.914+00:00",
+      "title": "One of the male White-spotted Bluethroats coming to my local spring for a drink",
+      "text": "One of the male White-spotted Bluethroats coming to my local spring for a drink. I have managed to get some details off the ring and am waiting to hear back. The ring is Spanish. #birds #birdphotography #birding #naturephotography #Alicante",
+      "images": [
+        "2026-12-20_one-of-the-male-white-spotted-bluethroats-coming-t_3n53ic6qxys24.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreidxnb36dogvabqvhqzbndtpeuffalewa3osow75gzco6k6encycba"
+      ],
+      "handle": "markbirdingpinoso.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2340,
+          "height": 3616,
+          "hash": "TVH1#gs:Rj~VR*WCt7xts:xZt6j["
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n52zfbcdlc2k",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n52zfbcdlc2k",
+      "created": "2026-12-20T02:52:54.112+00:00",
+      "title": "For the Dec.20, 2026 #ArtAdventCalendar, a Red-tailed Hawk",
+      "text": "For the Dec.20, 2026 #ArtAdventCalendar, a Red-tailed Hawk.\n\n#birds #birdphotography #ECK",
+      "images": [
+        "2026-12-20_for-the-dec-20-2026-artadventcalendar-a-red-tailed_3n52zfbcdlc2k.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreibv5riktell4fcrfoaz3xmcyllwwmcysoiyjz2w3cwy64yrr2sppm"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2662,
+          "height": 2470,
+          "hash": "LNH{7ljF^,%f_Nxut7afkR-;D%IB"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:twu4iqyasazfles5q5ci2dz3/app.bsky.feed.post/3n52w7yknys23",
+      "url": "https://bsky.app/profile/mikemelton.bsky.social/post/3n52w7yknys23",
+      "created": "2026-12-20T01:56:15.954+00:00",
+      "title": "I don't get to see Scissor-tailed Flycatchers often in the US, as we don't have those in…",
+      "text": "I don't get to see Scissor-tailed Flycatchers often in the US, as we don't have those in the Pacific Northwest, but I get to spend plenty of time with them when they come down and visit me in the dry forest of Costa Rica. They're having a great vacation, enjoying lots of bugs.\n\n#PQRS #birdoftheday",
+      "images": [
+        "2026-12-20_i-don-t-get-to-see-scissor-tailed-flycatchers-ofte_3n52w7yknys23.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:twu4iqyasazfles5q5ci2dz3/bafkreib3gu7gpu4vpq2p7ajpl5hrx54ccybem2acoxmafotmqkzeuo4xk4"
+      ],
+      "handle": "mikemelton.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2517,
+          "height": 1854,
+          "hash": "LeHe~^afRiR%0LM{axM|xuRjogWB"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:twu4iqyasazfles5q5ci2dz3/app.bsky.feed.post/3n52vogodv223",
+      "url": "https://bsky.app/profile/mikemelton.bsky.social/post/3n52vogodv223",
+      "created": "2026-12-20T01:46:26.778+00:00",
+      "title": "One of the best birds in Costa Rica, the Northern Bentbill",
+      "text": "One of the best birds in Costa Rica, the Northern Bentbill.\n\n#birds #nature At @casabentbill.bsky.social #CostaRica",
+      "images": [
+        "2026-12-20_one-of-the-best-birds-in-costa-rica-the-northern-b_3n52vogodv223.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:twu4iqyasazfles5q5ci2dz3/bafkreifmmcppwx53gd7g6zpn354f7vzk3jbqupcet3kds3qlvjbown2agi"
+      ],
+      "handle": "mikemelton.bsky.social",
+      "imageMeta": [
+        {
+          "width": 927,
+          "height": 1158,
+          "hash": "TBAxO_4py5IDtjxp4WxHxax.See@"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n52qz2v2ys2l",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n52qz2v2ys2l",
+      "created": "2026-12-20T00:22:54.806+00:00",
+      "title": "Rusty-cheeked scimitar babbler",
+      "text": "Rusty-cheeked scimitar babbler\n\nA medium-sized shy bird found in the hills of NorthBengal, Sikkim and North-east India. They rarely come out in open spaces, spends most of the time on ground foraging and feeding on insects, flies and other small invertebrates.  Quite noisy, heard not seen often.",
+      "images": [
+        "2026-12-20_rusty-cheeked-scimitar-babbler_3n52qz2v2ys2l.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreia6lprs4lp56iqnd2wrk6x4oky3trxtwcn4vn5wpwx7ifsh6owgvi"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1800,
+          "hash": "TGB}BH.NXM?+t6N1Rjx?t4IJogxZ"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n52qtqe5vs2l",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n52qtqe5vs2l",
+      "created": "2026-12-20T00:19:55.994+00:00",
+      "title": "Cedar Waxwing",
+      "text": "Cedar Waxwing\n\n It is a medium-sized bird that is mainly brown, gray, and yellow. Some of the wing feathers have red tips, the resemblance of which to sealing wax gives these birds their common name. It is a native of North and Central America.\n\n\uD83D\uDCF8: @zachvaughanphotography",
+      "images": [
+        "2026-12-20_cedar-waxwing_3n52qtqe5vs2l.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreidjy3m7pcfnhw5qclojgmjjraacybtpum4yh57grab3hlk6tqdnxe"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1389,
+          "hash": "T8BzXM_1N1~n.4X7IpSdWVx@WERQ"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n52qpaedpk2l",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n52qpaedpk2l",
+      "created": "2026-12-20T00:17:25.004+00:00",
+      "title": "Green Honeycreeper",
+      "text": "Green Honeycreeper\n\n Attractive small tanager of humid tropical lowlands. Found in humid evergreen forest edges, plantations, and gardens; at times with mixed-species feeding flocks of honeycreepers and euphonias. Often in pairs, feeding at all levels in fruiting trees and bushes. \n\uD83D\uDCF8: @murthyanantha",
+      "images": [
+        "2026-12-20_green-honeycreeper_3n52qpaedpk2l.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreieii5m62gip2vb5g4ttv3ytb7bxckuy5wtf4zjiwem35ajn4lhkwe"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1440,
+          "height": 1800,
+          "hash": "T7D^oCs[vy.lxvjX-xxoI^$wWEcD"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n52qn5boe22l",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n52qn5boe22l",
+      "created": "2026-12-20T00:16:14.664+00:00",
+      "title": "Snowy Owl",
+      "text": "Snowy Owl\n\nThe snowy owl, also known as the polar owl, the white owl and the Arctic owl, is a large, white owl of the true owl family. Snowy owls are native to the Arctic regions of both North America and the Palearctic, breeding mostly on the tundra. \n\n\uD83D\uDCF8: @ianneilsonphoto",
+      "images": [
+        "2026-12-20_snowy-owl_3n52qn5boe22l.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreifpus5evxpvzimqlcctfiyvi7n4phcbdg72opbph2m444mpcoco5q"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 972,
+          "height": 972,
+          "hash": "LJJuQ79cSPtS}O9cozslxtE4%0xC"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n52qjg26nk2l",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n52qjg26nk2l",
+      "created": "2026-12-20T00:14:09.638+00:00",
+      "title": "Javan Kingfisher",
+      "text": "Javan Kingfisher. \n\n Endemic to the  islands of Java & Bali.\n\nThe Javan kingfisher is a medium-sized bird (25–27 cm at maturity) with a distinctive large red bill; dark brown irises, head, throat, and collar; a purple body; vivid turquoise primary coverts, secondaries, & tail.\n\n\uD83D\uDCF8: @divadgals2",
+      "images": [
+        "2026-12-20_javan-kingfisher_3n52qjg26nk2l.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreihdqakv2yscqowikyrd5llgzwfx3tbrih53vtme7na25ejhtouxnm"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1440,
+          "hash": "T5CjIM.9Xhz_?u?[t?x:ilpUIo$U"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n52qfmblak2l",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n52qfmblak2l",
+      "created": "2026-12-20T00:12:01.951+00:00",
+      "title": "Bokmakierie Shrike",
+      "text": "Bokmakierie Shrike\n\nThis species is endemic to southern Africa, mainly in South Africa and Namibia, with an isolated population in the mountains of eastern Zimbabwe and western Mozambique.\nThe adult is a 22–23 cm long bird.\n\n\uD83D\uDCF8: @freda_strydom",
+      "images": [
+        "2026-12-20_bokmakierie-shrike_3n52qfmblak2l.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreihygm2um2iaejp37uphfr6wk4opujgox6giz5oy6o4sal4uw5uuli"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "hash": "TJGum?xVOH-@a~W;kqogs8Ska}sl"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:mqqstj5yzs6bgj52qc3hujdo/app.bsky.feed.post/3n52l4nrkfs2a",
+      "url": "https://bsky.app/profile/swede1952.bsky.social/post/3n52l4nrkfs2a",
+      "created": "2026-12-19T22:37:32.827+00:00",
+      "title": "Blue Jay 4",
+      "text": "Blue Jay 4\n\nI was sitting outside when all of the sudden pigeons took off zooming away from the yard. I looked up and a hawk was flying low across my yard, and a mockingbird was in pursuit. My reflexes failed to capture the scene. But ... here is a blue jay (Cyanocitta cristata).",
+      "images": [
+        "2026-12-19_blue-jay-4_3n52l4nrkfs2a.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mqqstj5yzs6bgj52qc3hujdo/bafkreiafph2cntw7siibvie3afrxltappjneu3qhrke4vwh5qsp5le6pwa"
+      ],
+      "handle": "swede1952.bsky.social",
+      "imageMeta": [
+        {
+          "width": 771,
+          "height": 978,
+          "hash": "TNAKgcR+4mx]xuRjaKayxuRiaet8"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n52kao5p6c2w",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n52kao5p6c2w",
+      "created": "2026-12-19T22:21:53.699+00:00",
+      "title": "A Dark-eyed Junco (slate-colored subspecies) checking out the frosty boardwalk",
+      "text": "A Dark-eyed Junco (slate-colored subspecies) checking out the frosty boardwalk.",
+      "images": [
+        "2026-12-19_a-dark-eyed-junco-slate-colored-subspecies-checkin_3n52kao5p6c2w.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreifpoqcywn3m2y4rz2wvcimdce4kcj3gv4k5rai54nowc2gz66cbty"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2384,
+          "height": 2166,
+          "hash": "LGMQx5%h-U?F~CW=ofogax%MIqIo"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n52jyepips2z",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n52jyepips2z",
+      "created": "2026-12-19T22:17:15.362+00:00",
+      "title": "Today’s #HolidayRobin wants to show off its wingtip and tail feathers",
+      "text": "Today’s #HolidayRobin wants to show off its wingtip and tail feathers. #ForJanet #birds #robins #backyardbirds #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-19_today-s-holidayrobin-wants-to-show-off-its-wingtip_3n52jyepips2z.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreif6tgokjddfowzkvzupjz4s5jl57wfxd2bdzdnqmstsgpxt6o5mri"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3655,
+          "height": 2436,
+          "hash": "LBAmrEQ.0JtQ%eRjNIWA4-o#-;RP"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n52cc5qsz224",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n52cc5qsz224",
+      "created": "2026-12-19T19:59:33.664+00:00",
+      "title": "A female Northern Cardinal on the boardwalk with a bit of berry on her beak",
+      "text": "A female Northern Cardinal on the boardwalk with a bit of berry on her beak. This is not the Queen of the Boardwalk; this bird has quite a bit more red in her eyebrows.",
+      "images": [
+        "2026-12-19_a-female-northern-cardinal-on-the-boardwalk-with-a_3n52cc5qsz224.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreig65g4yilmmrxxuz6oknarte3pmj7xyqy2vzf5qkihuc26xzkfvja"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2916,
+          "height": 2216,
+          "hash": "LHKduW?cb_xZ^QIVMxRj0Ls,VrS5"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:mqqstj5yzs6bgj52qc3hujdo/app.bsky.feed.post/3n4zur2owas2a",
+      "url": "https://bsky.app/profile/swede1952.bsky.social/post/3n4zur2owas2a",
+      "created": "2026-12-19T15:57:21.399+00:00",
+      "title": "Hot Heron",
+      "text": "Hot Heron\n\nThis great blue heron (Ardea herodias) flies low over a lake. I caught it almost from a perfect angle to capture its profile.  ...\n\n1/2\n\n#photo #photography #photographer #photographylovers #wildlife #nature #bird #birds #birding #birdwatching #birdphotography #heron #greatblueheron",
+      "images": [
+        "2026-12-19_hot-heron_3n4zur2owas2a.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mqqstj5yzs6bgj52qc3hujdo/bafkreihbve7ftufg3dhuwtsj5dxgc3kql3xju2ka7jgw4jpojqqt7qgaem"
+      ],
+      "handle": "swede1952.bsky.social",
+      "imageMeta": [
+        {
+          "width": 614,
+          "height": 228,
+          "hash": "LGI}@ejE?b?bx]WBoeax_NozD%Mx"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n4zpgerjek2i",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n4zpgerjek2i",
+      "created": "2026-12-19T14:21:54.159+00:00",
+      "title": "Per Rob: Today's #BirdOfTheDay theme is #PQRS, any bird whose official name starts with…",
+      "text": "Per Rob: Today's #BirdOfTheDay theme is #PQRS, any bird whose official name starts with one of these letters.\nThe Alt theme is #Black&White, birds with Black & White in their plumage. #birds #birdphotography #ECK\n\nFrom the archives, 2 Sandhill Cranes.",
+      "images": [
+        "2026-12-19_per-rob-today-s-birdoftheday-theme-is-pqrs-any-bir_3n4zpgerjek2i.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreiafgprx6ja32zr2j5ibgw45y2xc3cgk77a6ann2v2xkhydkk2omka"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1521,
+          "height": 1238,
+          "hash": "L9Gu2J?bR44TwIi_%f%f4Un#-p%M"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:dmzsfmbh2ieyhexwrpq3ud6f/app.bsky.feed.post/3n4zpbivj5s2g",
+      "url": "https://bsky.app/profile/stevewaycott.bsky.social/post/3n4zpbivj5s2g",
+      "created": "2026-12-19T14:19:10.712+00:00",
+      "title": "Black Guillemot in its salt & pepper winter plumage riding the swells",
+      "text": "I particularly like the little water droplet hat sitting oh-so-perfectly on top of their head.",
+      "images": [
+        "2026-12-19_black-guillemot-in-its-salt-pepper-winter-plumage_3n4zpbivj5s2g.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dmzsfmbh2ieyhexwrpq3ud6f/bafkreiayzkuwmnay7z7i4buut3npq4mk3ra7f4n2pinq4vdwqj45sallxu"
+      ],
+      "handle": "stevewaycott.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1638,
+          "height": 2048,
+          "hash": "TDBg6+4:0L%Ms:Ip0L-n%14nad-o"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:mqqstj5yzs6bgj52qc3hujdo/app.bsky.feed.post/3n4zovw47pc2o",
+      "url": "https://bsky.app/profile/swede1952.bsky.social/post/3n4zovw47pc2o",
+      "created": "2026-12-19T14:12:41.912+00:00",
+      "title": "Suspended in Sunshine",
+      "text": "Suspended in Sunshine\n\nThis ruby-throated hummingbird appears to have just withdrawn from the nectar feeder, with a tiny droplet of liquid still clinging to her long, needle-like beak. Perhaps her next move was to hover forward and sample the nectar from another flower-shaped feeding port.",
+      "images": [
+        "2026-12-19_suspended-in-sunshine_3n4zovw47pc2o.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mqqstj5yzs6bgj52qc3hujdo/bafkreid7px5wf45wfxmycoeo7okxts54tdsi7irrrmasobyrovsc33fswy"
+      ],
+      "handle": "swede1952.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1096,
+          "height": 687,
+          "hash": "LlHvh+}X=Gwuv#v$wes:EkNdNIRl"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:dmzsfmbh2ieyhexwrpq3ud6f/app.bsky.feed.post/3n4zo7dytlb2z",
+      "url": "https://bsky.app/profile/stevewaycott.bsky.social/post/3n4zo7dytlb2z",
+      "created": "2026-12-19T14:00:00+00:00",
+      "title": "Black Guillemot in its salt & pepper winter plumage riding the swells",
+      "text": "Black Guillemot in its salt & pepper winter plumage riding the swells.\n\nDipper Harbour, #NewBrunswick, Canada\nDecember 2026\n\n\uD83D\uDCF8 #birds #BLGU #marinelife #nature #wildlife #photography #Nikon #Z9 #Nikkor800pf",
+      "images": [
+        "2026-12-19_black-guillemot-in-its-salt-pepper-winter-plumage_3n4zo7dytlb2z.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dmzsfmbh2ieyhexwrpq3ud6f/bafkreidsdldwxx24d6wvcn56wo66p74aydbifc6p25gu4fhqcw6sqwkyre"
+      ],
+      "handle": "stevewaycott.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2048,
+          "height": 1365,
+          "hash": "L78#g8x_0KNHI=oI%2S6OINH$x-;"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n4zhfece2227",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n4zhfece2227",
+      "created": "2026-12-19T11:58:10.163+00:00",
+      "title": "for Rob’s theme of #PQRS here’s a twin P —  a piping plover out for a stroll",
+      "text": "for Rob’s theme of #PQRS here’s a twin P —  a piping plover out for a stroll. #BirdOfTheDay #birds #plovers #shorebirds #birdphotography #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-19_for-rob-s-theme-of-pqrs-here-s-a-twin-p-a-piping-p_3n4zhfece2227.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreign52oiiqc4rv2vi4rjjegckcmo34l2xotvybt7dh3xdcaofttqpe"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2644,
+          "height": 2894,
+          "hash": "T6Guq6~qj;tTNFM{V@xut8kEV?oz"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n4zahbpdp22f",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n4zahbpdp22f",
+      "created": "2026-12-19T09:53:58.371+00:00",
+      "title": "My #birdoftheday #PQRS are these male Pintail taken in China earlier this year",
+      "text": "My #birdoftheday #PQRS are these male Pintail taken in China earlier this year. Super ducks. #birds #birdphotography",
+      "images": [
+        "2026-12-19_my-birdoftheday-pqrs-are-these-male-pintail-taken_3n4zahbpdp22f.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreihrrujyuwnqdfgqrbbysy25n6xqehbgcyrwymvdxrg5hbhq2msigq"
+      ],
+      "handle": "markbirdingpinoso.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2109,
+          "height": 1651,
+          "hash": "LQK^~e-;yEs:?wM{Mxt8R.j]VsWB"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:e6jmhyr6whp2iiupo3e4kbdm/app.bsky.feed.post/3n4za6ehdyk2f",
+      "url": "https://bsky.app/profile/tarasmithson.bsky.social/post/3n4za6ehdyk2f",
+      "created": "2026-12-19T09:48:59.263+00:00",
+      "title": "#PQRS #BirdOfTheDay",
+      "text": "#PQRS #BirdOfTheDay\n\nWhat, I'm not here. I'm not biting anything. I'm just a Banksia.   \uD83C\uDF3F\uD83E\uDD2B\n\nRainbow Lorikeet \uD83E\uDD9C pretending he is just Australian Flora. \uD83E\uDD77\uD83C\uDF33\n\n#Birds #Nature #Wildlife #BirdsOfBlueSky #Photography",
+      "images": [
+        "2026-12-19_pqrs-birdoftheday_3n4za6ehdyk2f.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e6jmhyr6whp2iiupo3e4kbdm/bafkreieyyulnlbttootytumgajeepr7zeucfctpncs3l3r4n4dmiolchne"
+      ],
+      "handle": "tarasmithson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3724,
+          "height": 2793,
+          "hash": "LOEe*ioc4=%0WFNIWoa|0hIq%0n$"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n4z2uob5gs2c",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n4z2uob5gs2c",
+      "created": "2026-12-19T08:14:05.289+00:00",
+      "title": "I have at last managed to get some good shots of Dartford Warblers",
+      "text": "I have at last managed to get some good shots of Dartford Warblers. I had 2 birds feeding close to my car near my local spring. Such beautiful little warblers. Have a great weekend everyone. #birds #birdphotography #birding #naturephotography #Alicante",
+      "images": [
+        "2026-12-19_i-have-at-last-managed-to-get-some-good-shots-of-d_3n4z2uob5gs2c.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreigajcsarws2ml6ubh76j754wz2oh75tdrb2t6mrq64xfafjcewj5m"
+      ],
+      "handle": "markbirdingpinoso.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1492,
+          "height": 1968,
+          "hash": "T5KAcktP-n_09aNH01bI9bn4R%%K"
+        }
+      ]
+    },
     {
       "uri": "at://did:plc:qs5j7nbwnd3d5ewx3co2qrgu/app.bsky.feed.post/3n4yxdjcxqc2v",
       "url": "https://bsky.app/profile/leo-in-merimbula.bsky.social/post/3n4yxdjcxqc2v",
