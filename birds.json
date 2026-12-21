@@ -1,20 +1,293 @@
 {
   "accounts": {
-    "elnopower.bsky.social": "2026-12-20T00:22:54.806+00:00",
-    "jocelynanderson.bsky.social": "2026-12-19T22:21:53.699+00:00",
-    "stevewaycott.bsky.social": "2026-12-19T14:19:10.712+00:00",
+    "elnopower.bsky.social": "2026-12-20T22:19:05.945+00:00",
+    "jocelynanderson.bsky.social": "2026-12-20T21:53:16.621+00:00",
+    "stevewaycott.bsky.social": "2026-12-20T14:00:00+00:00",
     "mikemelton.bsky.social": "2026-12-20T01:56:15.954+00:00",
-    "swede1952.bsky.social": "2026-12-19T22:37:32.827+00:00",
+    "swede1952.bsky.social": "2026-12-20T16:25:57.408+00:00",
     "tarasmithson.bsky.social": "2026-12-19T09:48:59.263+00:00",
     "pamkeenwilliams.bsky.social": "2026-12-09T00:50:49.265+00:00",
-    "markbirdingpinoso.bsky.social": "2026-12-20T07:19:36.914+00:00",
-    "lorichirp.bsky.social": "2026-12-20T02:52:54.112+00:00",
+    "markbirdingpinoso.bsky.social": "2026-12-20T08:38:21.328+00:00",
+    "lorichirp.bsky.social": "2026-12-21T02:40:44.155+00:00",
     "one-hashtag-birds.bsky.social": "2026-12-15T12:00:06+00:00",
-    "steddybirds.bsky.social": "2026-12-19T22:17:15.362+00:00",
+    "steddybirds.bsky.social": "2026-12-20T20:07:53.024+00:00",
     "dwebstersf.bsky.social": "2026-12-17T16:11:30.101+00:00",
-    "leo-in-merimbula.bsky.social": "2026-12-20T07:27:23.89+00:00"
+    "leo-in-merimbula.bsky.social": "2026-12-21T07:05:49.645+00:00"
   },
   "posts": [
+    {
+      "uri": "at://did:plc:qs5j7nbwnd3d5ewx3co2qrgu/app.bsky.feed.post/3n55xyhbh5c2s",
+      "url": "https://bsky.app/profile/leo-in-merimbula.bsky.social/post/3n55xyhbh5c2s",
+      "created": "2026-12-21T07:05:49.645+00:00",
+      "title": "Sooty Tern at sunrise on Lord Howe Island",
+      "text": "Sooty Tern at sunrise on Lord Howe Island. #BirdOfTheDay #seabirds #WildOz",
+      "images": [
+        "2026-12-21_sooty-tern-at-sunrise-on-lord-howe-island_3n55xyhbh5c2s.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qs5j7nbwnd3d5ewx3co2qrgu/bafkreienabdmo3jqokgp3oztyin7rcdy6qsdfnzequdqscl52ec4574ssi"
+      ],
+      "handle": "leo-in-merimbula.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1800,
+          "height": 1200,
+          "hash": "LoRA4pZ%V]xt}9spazWB4sS}X7ae"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n55j6gmvos2o",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n55j6gmvos2o",
+      "created": "2026-12-21T02:40:44.155+00:00",
+      "title": "For #MallardMonday, a young male Mallard duck in parrot's feather, an invasive aquatic…",
+      "text": "For #MallardMonday, a young male Mallard duck in parrot's feather, an invasive aquatic greenery. #birds #birdphotography #ECK",
+      "images": [
+        "2026-12-21_for-mallardmonday-a-young-male-mallard-duck-in-par_3n55j6gmvos2o.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreiedv24ltvtqpd56eerif4gv22vpa4u6wjgzubvz3ge2hbuda72v4u"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 2983,
+          "hash": "LZHy8Jnmbcx]~qsnofozs?ockBoM"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n54z4g4cic2f",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n54z4g4cic2f",
+      "created": "2026-12-20T21:53:16.621+00:00",
+      "title": "We have the slate-colored subspecies of the Dark-eyed Junco here in Michigan",
+      "text": "We have the slate-colored subspecies of the Dark-eyed Junco here in Michigan. The males are gray and white, while some females have can have quite a few lovely brown feathers.",
+      "images": [
+        "2026-12-20_we-have-the-slate-colored-subspecies-of-the-dark-e_3n54z4g4cic2f.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreig2erzvwbrdmlqsrd5fronct2qmrfmvh7rlnvjnm3rcsveqmjxiiy"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 2664,
+          "hash": "LJJtr6%hR:%L%2DiRkt7IU4mX8W="
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n54ujqufps23",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n54ujqufps23",
+      "created": "2026-12-20T20:31:15.424+00:00",
+      "title": "If you look closely, you can see the tiny backward-facing barbs on this Red-bellied…",
+      "text": "If you look closely, you can see the tiny backward-facing barbs on this Red-bellied Woodpecker's tongue. These barbs help to extract insects out of crevices.",
+      "images": [
+        "2026-12-20_if-you-look-closely-you-can-see-the-tiny-backward_3n54ujqufps23.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreif6qyyj6fvjdvohcaomtc3lmlxzuwiqs3digzcmlwqnzreintq5ri"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2138,
+          "height": 1498,
+          "hash": "LHK,gMGI1g^jzDtjPoVYxuR+ourX"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n54t7xgqdc2j",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n54t7xgqdc2j",
+      "created": "2026-12-20T20:07:53.024+00:00",
+      "title": "For today’s #HolidayRobin we wistfully remember those warm spring days",
+      "text": "For today’s #HolidayRobin we wistfully remember those warm spring days! #ForJanet #Robins #backyardbirds #birdphotography #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-20_for-today-s-holidayrobin-we-wistfully-remember-tho_3n54t7xgqdc2j.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreiehagkeaknmybodtgxy3qwf6i4v4giya2rmis4pqysf37rgkwx33u"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3598,
+          "height": 2398,
+          "hash": "L8Fj0%.5YLyA_IoeVunjKIk9v*ae"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n54jz5ai4k2m",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n54jz5ai4k2m",
+      "created": "2026-12-20T17:23:00.549+00:00",
+      "title": "For #SimpleSunday, a male House Finch in a bare tree",
+      "text": "For #SimpleSunday, a male House Finch in a bare tree. #birds #birdphotography #ECK",
+      "images": [
+        "2026-12-20_for-simplesunday-a-male-house-finch-in-a-bare-tree_3n54jz5ai4k2m.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreifyhvqwjsijkmydn5lp2fkuletnttfosrkd35ejo7s3v327yz2fpu"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 3000,
+          "hash": "L9E}KF]{Nz%hX=s8jZXUNfXAjEX9"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n54h6v2p2c2l",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n54h6v2p2c2l",
+      "created": "2026-12-20T16:32:32.085+00:00",
+      "title": "\"Wings up high, eyes on the prize, breakfast caught\uD83D\uDCF7 beneath morning skies",
+      "text": "\"Wings up high, eyes on the prize, breakfast caught\uD83D\uDCF7 beneath morning skies. Splash and skill in one swift flight, nature's hunter nails it right!\" \n\n Great Blue Heron\n\uD83D\uDCCD Tampa Bay, FL\n\n\uD83D\uDCF7©️ 2o26 Olivia Widjaja. All Rights Reserved.",
+      "images": [
+        "2026-12-20_wings-up-high-eyes-on-the-prize-breakfast-caught-b_3n54h6v2p2c2l.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreiemqtwkb3t7qubi36hbawccjomquhnxqyqvvmsdu7rk3a4wvgac5q"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1611,
+          "hash": "TABDWu-p9b?afixu0KIV?GIqM|og"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:mqqstj5yzs6bgj52qc3hujdo/app.bsky.feed.post/3n54gt4o4c22p",
+      "url": "https://bsky.app/profile/swede1952.bsky.social/post/3n54gt4o4c22p",
+      "created": "2026-12-20T16:25:57.408+00:00",
+      "title": "Hidden in Plain Sight",
+      "text": "Hidden in Plain Sight\n\nThis pine warbler was difficult to spot among the grasses in the field. Normally, when I encounter pine warblers,  ...\n\n1/2\n\n#photo #photography #photographer #photographylovers #wildlife #nature #bird #birds #birding #birdwatching #birdphotography #pinewarbler",
+      "images": [
+        "2026-12-20_hidden-in-plain-sight_3n54gt4o4c22p.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mqqstj5yzs6bgj52qc3hujdo/bafkreiczsr7siwdwnovu2ddxwpsi7gv7jzjaupnoubn3z6cszr3jrurrwq"
+      ],
+      "handle": "swede1952.bsky.social",
+      "imageMeta": [
+        {
+          "width": 869,
+          "height": 554,
+          "hash": "LJHK|5Mzxr--~Tni%1j=?Fnlaij?"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n54b727yzs2r",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n54b727yzs2r",
+      "created": "2026-12-20T14:45:15.041+00:00",
+      "title": "Per Atlantic Birding: Today’s #BirdOfTheDay theme is",
+      "text": "Per Atlantic Birding: Today’s #BirdOfTheDay theme is:\n\n#Silhouette; any bird captured in silhouette\n\nAlt. is #Orange; on the bird or in the shot\n\nFor a twofer+, Canada Geese in silhouette in an orange sunrise. #birds #birdphotography #ECK #ColorADay #OrangeSun",
+      "images": [
+        "2026-12-20_per-atlantic-birding-today-s-birdoftheday-theme-is_3n54b727yzs2r.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreifuh5e3zposcgwpuj7yvmtjvhyoixq4ssushgd4snt4s76kabr7l4"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 3000,
+          "hash": "LQIDZ}0gE2-:~TRPM|o}0%$~j?Rl"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:dmzsfmbh2ieyhexwrpq3ud6f/app.bsky.feed.post/3n546obtxsa2w",
+      "url": "https://bsky.app/profile/stevewaycott.bsky.social/post/3n546obtxsa2w",
+      "created": "2026-12-20T14:00:00+00:00",
+      "title": "My photo buddies and I were pleasantly surprised by an unexpected visitor as we were…",
+      "text": "My photo buddies and I were pleasantly surprised by an unexpected visitor as we were photographing sea birds from a fishing wharf a couple weeks ago. (Harbour Seal)\n\nBack Bay, #NewBrunswick, Canada\nDecember 2026\n\n\uD83D\uDCF8 #mammals #marinelife #seal #nature #wildlife #photography #Nikon #Z9 #Nikkor800pf",
+      "images": [
+        "2026-12-20_my-photo-buddies-and-i-were-pleasantly-surprised-b_3n546obtxsa2w.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dmzsfmbh2ieyhexwrpq3ud6f/bafkreicjk6hjlnemjggvmionfgfdhfdyjqx3j2pqejekaislyzcro73g7u"
+      ],
+      "handle": "stevewaycott.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2048,
+          "height": 1365,
+          "hash": "LAFGRlo#IAx^_4ogR*WC8_kCs,V?"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n542vxvk2k2f",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n542vxvk2k2f",
+      "created": "2026-12-20T12:52:48.167+00:00",
+      "title": "And for today’s Alt",
+      "text": "And for today’s Alt. theme of #Orange of course I’ll pick a Baltimore oriole. #BirdOfTheDay #birds #orioles #backyardbirds #birdphotography #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-20_and-for-today-s-alt_3n542vxvk2k2f.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreig2tvatxl6mfcrjcpasr674mhw2p76mebivylwq5ocllwadmmbzfa"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1394,
+          "height": 929,
+          "hash": "LHCjUpX]5QkX_MXhNYRnTHOT?ZWA"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n542phfk5k2f",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n542phfk5k2f",
+      "created": "2026-12-20T12:49:09.524+00:00",
+      "title": "For today’s theme of #Silhouette here’s a ruby-throated hummingbird taking a moment to…",
+      "text": "For today’s theme of #Silhouette here’s a ruby-throated hummingbird taking a moment to rest in the early evening. #BirdOfTheDay #birds #hummingbirds #backyardbirds #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-20_for-today-s-theme-of-silhouette-here-s-a-ruby-thro_3n542phfk5k2f.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreic4aqakyq4s2gbk457vmpp3jb4c5q7dptyhtissr7egmyty3r4pkq"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1249,
+          "height": 2452,
+          "hash": "T8GS+g%ixv%%Rij[t8ogRi%hozax"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n53moyckmk24",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n53moyckmk24",
+      "created": "2026-12-20T08:38:21.328+00:00",
+      "title": "My #birdoftheday #orange has to be this European Robin at my local spring",
+      "text": "My #birdoftheday #orange has to be this European Robin at my local spring. Mainly a winter visitor to the area but very elusive birds here. #birds #birdphotography #naturephotography",
+      "images": [
+        "2026-12-20_my-birdoftheday-orange-has-to-be-this-european-rob_3n53moyckmk24.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreiadvgq23s2e2uhlhsmlrukqeyixlrhq236rgjrmj6hqmphfho774u"
+      ],
+      "handle": "markbirdingpinoso.bsky.social",
+      "imageMeta": [
+        {
+          "width": 549,
+          "height": 944,
+          "hash": "T9LyiU-pSy+aD*T0~n%0xGEjxt,n"
+        }
+      ]
+    },
     {
       "uri": "at://did:plc:qs5j7nbwnd3d5ewx3co2qrgu/app.bsky.feed.post/3n53iq43wbk2s",
       "url": "https://bsky.app/profile/leo-in-merimbula.bsky.social/post/3n53iq43wbk2s",
