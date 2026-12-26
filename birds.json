@@ -1,20 +1,335 @@
 {
   "accounts": {
-    "elnopower.bsky.social": "2026-12-24T22:11:32.804+00:00",
-    "jocelynanderson.bsky.social": "2026-12-24T22:12:44.258+00:00",
-    "stevewaycott.bsky.social": "2026-12-24T16:00:00+00:00",
+    "elnopower.bsky.social": "2026-12-26T00:14:24.505+00:00",
+    "jocelynanderson.bsky.social": "2026-12-26T00:10:01.55+00:00",
+    "stevewaycott.bsky.social": "2026-12-25T16:00:00+00:00",
     "mikemelton.bsky.social": "2026-12-24T03:12:33.335+00:00",
-    "swede1952.bsky.social": "2026-12-24T16:08:47.911+00:00",
+    "swede1952.bsky.social": "2026-12-25T17:14:59.847+00:00",
     "tarasmithson.bsky.social": "2026-12-24T09:52:48.493+00:00",
     "pamkeenwilliams.bsky.social": "2026-12-09T00:50:49.265+00:00",
-    "markbirdingpinoso.bsky.social": "2026-12-25T07:47:26.628+00:00",
-    "lorichirp.bsky.social": "2026-12-24T14:36:36.226+00:00",
-    "one-hashtag-birds.bsky.social": "2026-12-24T00:54:42.86+00:00",
-    "steddybirds.bsky.social": "2026-12-24T15:06:56.988+00:00",
+    "markbirdingpinoso.bsky.social": "2026-12-26T07:41:42.636+00:00",
+    "lorichirp.bsky.social": "2026-12-26T02:36:25.645+00:00",
+    "one-hashtag-birds.bsky.social": "2026-12-26T01:20:08.15+00:00",
+    "steddybirds.bsky.social": "2026-12-25T14:31:10.08+00:00",
     "dwebstersf.bsky.social": "2026-12-23T16:19:12.993+00:00",
     "leo-in-merimbula.bsky.social": "2026-12-25T06:37:22.261+00:00"
   },
   "posts": [
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n5kmd7tags2l",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n5kmd7tags2l",
+      "created": "2026-12-26T07:41:42.636+00:00",
+      "title": "How cute are Long-tailed Tits - they almost appear mouse like at times",
+      "text": "How cute are Long-tailed Tits - they almost appear mouse like at times. This one was taken on a trip back to the UK as they are so tricky to photograph in my part of Spain. #birds #birdphotography #birding #naturephotography",
+      "images": [
+        "2026-12-26_how-cute-are-long-tailed-tits-they-almost-appear-m_3n5kmd7tags2l.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreigm74bou5mdgcmhmwo6amxzyh3izu3nw5g4ywu3deydt4twkff53q"
+      ],
+      "handle": "markbirdingpinoso.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1633,
+          "height": 2192,
+          "hash": "TBEMLHrpFo*Jm+t5Mbw~%iDzgOk?"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n5k3bdf4ts2e",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n5k3bdf4ts2e",
+      "created": "2026-12-26T02:36:25.645+00:00",
+      "title": "For #SmallBirdSaturday, a Black-capped Chickadee",
+      "text": "For #SmallBirdSaturday, a Black-capped Chickadee! #LittleBirds #birds #birdphotography #ECK",
+      "images": [
+        "2026-12-26_for-smallbirdsaturday-a-black-capped-chickadee_3n5k3bdf4ts2e.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreih4c3xqsmvgavxkuu6wa5dyp7omo56ykli34hehvdaoz47evrdysy"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2869,
+          "height": 1894,
+          "hash": "LUH{4pH;nz%hxYf+t8ogt7WBf5jY"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:grtbnlnfhkn56vclg4bzs7n3/app.bsky.feed.post/3n5jwyvwwy22d",
+      "url": "https://bsky.app/profile/one-hashtag-birds.bsky.social/post/3n5jwyvwwy22d",
+      "created": "2026-12-26T01:20:08.15+00:00",
+      "title": "Golden Eagle",
+      "text": "Golden Eagle\n\n#birds",
+      "images": [
+        "2026-12-26_golden-eagle_3n5jwyvwwy22d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:grtbnlnfhkn56vclg4bzs7n3/bafkreickivq4gg4hauvyuksm45ai4eehrqjzi3yfrsclzvhjxp3m6hxx5q"
+      ],
+      "handle": "one-hashtag-birds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 886,
+          "height": 886,
+          "hash": "L%K_wtt8kCogyGj[fPfkV=aeWBj["
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n5jtdeyf7c22",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n5jtdeyf7c22",
+      "created": "2026-12-26T00:14:24.505+00:00",
+      "title": "Green Catbird",
+      "text": "Green Catbird \n\nThis is a beautiful Australian bird with rich green plumage, distinctive white spots, and striking red eyes. \n\nEats mainly fruits and berries, along with insects, flowers, and other plant material.",
+      "images": [
+        "2026-12-26_green-catbird_3n5jtdeyf7c22.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreifhctaxp3ab7ce6ujfcfnnztjht4rwlvpzrhpzzkps6iec7tyviqi"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1350,
+          "hash": "TEEo_Ko}~DISxZrX8_bv9sD+s,tk"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n5jt3kalic2g",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n5jt3kalic2g",
+      "created": "2026-12-26T00:10:01.55+00:00",
+      "title": "A Tufted Titmouse looking like they are waving hello to an incoming Black-capped Chickadee",
+      "text": "A Tufted Titmouse looking like they are waving hello to an incoming Black-capped Chickadee",
+      "images": [
+        "2026-12-26_a-tufted-titmouse-looking-like-they-are-waving-hel_3n5jt3kalic2g.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreifbzvlkqswwfeytswu72kmsue54gehzthgvawmr5j4uzsqn4jif3i"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 2168,
+          "hash": "LIMk9SMwDi-=9fIU-;xu~qj]R+M{"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n5jsypv36222",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n5jsypv36222",
+      "created": "2026-12-26T00:08:26.777+00:00",
+      "title": "Summer Tanager (Piranga rubra)",
+      "text": "- Summer Tanager (Piranga rubra) in Alabama, USA \n- Photo courtesy of Mark Watts.",
+      "images": [
+        "2026-12-26_summer-tanager-piranga-rubra_3n5jsypv36222.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreie42uj7zvyotnpp5kybjyzym542f57jee2fymz6r5irm4i7f6fsnu"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1639,
+          "height": 2048,
+          "hash": "TEDvWLq]Q4wITatP6LNH+J9tnS$+"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n5jr67cipc2z",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n5jr67cipc2z",
+      "created": "2026-12-25T23:35:43.285+00:00",
+      "title": "I was happy to see a small flock of Pine Siskins last week but they went to a very high…",
+      "text": "I was happy to see a small flock of Pine Siskins last week but they went to a very high tree and the lighting was terrible. I did manage to get a shot of one straggler though! #birds #birdphotography #ECK #BirdsSeenIn2026 #Canada",
+      "images": [
+        "2026-12-25_i-was-happy-to-see-a-small-flock-of-pine-siskins-l_3n5jr67cipc2z.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreiayb6bvbxyz3saeqc7vg55gtd5lrmt5fv7eyjmycyr7kfgngm5o6y"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2612,
+          "height": 2028,
+          "hash": "L6JuGso$%$-;?Fn+.9.8kE8^R4%N"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n5jnky57i22i",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n5jnky57i22i",
+      "created": "2026-12-25T22:31:16.996+00:00",
+      "title": "A male Northern Cardinal hopping about the snowy path",
+      "text": "A male Northern Cardinal hopping about the snowy path.",
+      "images": [
+        "2026-12-25_a-male-northern-cardinal-hopping-about-the-snowy-p_3n5jnky57i22i.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreig2p53dt4uunym3mpuqs46te7hbopdckn2er7aycluytpw7einebe"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 3272,
+          "hash": "L%OpADofXSs:8^WVW;aepJkCi_a#"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:mqqstj5yzs6bgj52qc3hujdo/app.bsky.feed.post/3n5j3vg3xus2o",
+      "url": "https://bsky.app/profile/swede1952.bsky.social/post/3n5j3vg3xus2o",
+      "created": "2026-12-25T17:14:59.847+00:00",
+      "title": "Feed Me, Seymour",
+      "text": "Feed Me, Seymour\n\nHere is a male house finch (Haemorhous mexicanus) feeding a juvenile.  ...\n\n1/3\n\n#photo #photography #photographer #photographylovers #wildlife #nature #bird #birds #birding #birdwatching #birdphotography #housefinches",
+      "images": [
+        "2026-12-25_feed-me-seymour_3n5j3vg3xus2o.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mqqstj5yzs6bgj52qc3hujdo/bafkreietyo5y6vz7gq5hmdhhfc6wemu4q3ardngon5kz7obk5h6zvnr5oe"
+      ],
+      "handle": "swede1952.bsky.social",
+      "imageMeta": [
+        {
+          "width": 512,
+          "height": 335,
+          "hash": "LEAd+E4Vy5E5^+D+o]RW55xaoMn,"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:dmzsfmbh2ieyhexwrpq3ud6f/app.bsky.feed.post/3n5ixq2quig2j",
+      "url": "https://bsky.app/profile/stevewaycott.bsky.social/post/3n5ixq2quig2j",
+      "created": "2026-12-25T16:00:00+00:00",
+      "title": "Everybody sing with me",
+      "text": "Everybody sing with me:\n\n\" ♫ ... and a raptor in a spruce treeeeee. ♫ \"\n\nMerry Christmas, friends! I hope you have a wonderful holiday.\n\n\uD83D\uDCF8 #christmas #birds #raptor #roughleggedhawk #RLHA #tantramar #nature #wildlife #photography #Nikon #Z9 #Nikkor800pf",
+      "images": [
+        "2026-12-25_everybody-sing-with-me_3n5ixq2quig2j.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dmzsfmbh2ieyhexwrpq3ud6f/bafkreibilxnay7yb5kqusm5ji6rmmjfi5h65qydpmvsk57vkc2toy476le"
+      ],
+      "handle": "stevewaycott.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1638,
+          "height": 2048,
+          "hash": "TgKUKAt7og?ba{Rj~WoeoI%Lofof"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n5itpx2ghc2o",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n5itpx2ghc2o",
+      "created": "2026-12-25T14:48:46.34+00:00",
+      "title": "Per Rob: Today's #BirdOfTheDay theme is #Robins, any of the Robin species from around the…",
+      "text": "Per Rob: Today's #BirdOfTheDay theme is #Robins, any of the Robin species from around the world.\nThe Alt theme is #SideView, any bird side on to the Photographer.\n\nTodays main theme also covers Day 31 of #HolidayRobin  #ForJanet #birds #ECK #birdphotography\n\nA (North) American Robin",
+      "images": [
+        "2026-12-25_per-rob-today-s-birdoftheday-theme-is-robins-any-o_3n5itpx2ghc2o.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreic5sz2lljf7upt4xift2smfizzo7jsxlan7iukphnvfq4sjs2elbq"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 3000,
+          "hash": "LNFZ[ntjs9S6.kwdnPox9GnhVtV?"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n5isqhpgwc2r",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n5isqhpgwc2r",
+      "created": "2026-12-25T14:31:10.08+00:00",
+      "title": "#MerryChristmas to all",
+      "text": "#MerryChristmas to all!\n#birds #backyardbirds #birdoftheday #birdphotography #cardinals #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-25_merrychristmas-to-all_3n5isqhpgwc2r.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreia6ga6ydoycyu4ouo3mmpusgfg3ks2uq2d56qqralr3x4unfebyyy"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1766,
+          "height": 1177,
+          "hash": "LHG[$m?cyEkB00IUt7D%9ZRjMdM_"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n5is4fg5ts2j",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n5is4fg5ts2j",
+      "created": "2026-12-25T14:19:56.569+00:00",
+      "title": "Today’s #HolidayRobin gets a tasty present",
+      "text": "Today’s #HolidayRobin gets a tasty present! Suet! Happy Holidays to all! #ForJanet #robins #birds #backyardbirds #birdphotography #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-25_today-s-holidayrobin-gets-a-tasty-present_3n5is4fg5ts2j.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreiditfehhngvr7kmqhz6mnf543rlcllht4fmj4mljfzbw4xfd3zska"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3066,
+          "height": 3184,
+          "hash": "TOQS^|IV_4IVof%2tSM|4n%2M{Io"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:mqqstj5yzs6bgj52qc3hujdo/app.bsky.feed.post/3n5iotd3rdk2h",
+      "url": "https://bsky.app/profile/swede1952.bsky.social/post/3n5iotd3rdk2h",
+      "created": "2026-12-25T13:21:10.941+00:00",
+      "title": "The White Wing",
+      "text": "The White Wing\n\nWhite-winged doves (Zenaida asiatica) are relatively rare visitors to my backyard, although one or two usually stop by each year.",
+      "images": [
+        "2026-12-25_the-white-wing_3n5iotd3rdk2h.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mqqstj5yzs6bgj52qc3hujdo/bafkreif6edxghy5fdk2t7l2hs26oycqg4h2ts6sx5incquaa4kcqrw3qom"
+      ],
+      "handle": "swede1952.bsky.social",
+      "imageMeta": [
+        {
+          "width": 876,
+          "height": 861,
+          "hash": "LSGu{*?INL9F0JbEITM|%Moe%NWU"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n5i6wyiq6c25",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n5i6wyiq6c25",
+      "created": "2026-12-25T08:36:54.182+00:00",
+      "title": "My #birdoftheday #robins has to be a bit different - the stunning Oriental Magpie Robin…",
+      "text": "My #birdoftheday #robins has to be a bit different - the stunning Oriental Magpie Robin from Hong Kong earlier this year. Super birds. #birds #birdphotography #naturephotography",
+      "images": [
+        "2026-12-25_my-birdoftheday-robins-has-to-be-a-bit-different-t_3n5i6wyiq6c25.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreicrratxvadipiwlp26cqkrhoatpfbtwbqhofwqttz2d6imagnjcwi"
+      ],
+      "handle": "markbirdingpinoso.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1560,
+          "height": 2619,
+          "hash": "T7H-+0Z$~8%34nwG-3IoA0?Fxt9b"
+        }
+      ]
+    },
     {
       "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n5i46kgd4225",
       "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n5i46kgd4225",
