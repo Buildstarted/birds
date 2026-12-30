@@ -1,20 +1,524 @@
 {
   "accounts": {
-    "elnopower.bsky.social": "2026-12-29T01:34:53.403+00:00",
-    "jocelynanderson.bsky.social": "2026-12-28T22:50:19.609+00:00",
-    "stevewaycott.bsky.social": "2026-12-28T16:00:00+00:00",
+    "elnopower.bsky.social": "2026-12-30T03:10:32.583+00:00",
+    "jocelynanderson.bsky.social": "2026-12-29T22:49:38.098+00:00",
+    "stevewaycott.bsky.social": "2026-12-29T16:00:00+00:00",
     "mikemelton.bsky.social": "2026-12-29T03:31:35.833+00:00",
-    "swede1952.bsky.social": "2026-12-28T17:08:18.192+00:00",
-    "tarasmithson.bsky.social": "2026-12-28T11:24:29.057+00:00",
-    "pamkeenwilliams.bsky.social": "2026-12-09T00:50:49.265+00:00",
-    "markbirdingpinoso.bsky.social": "2026-12-28T08:19:43.239+00:00",
-    "lorichirp.bsky.social": "2026-12-29T02:39:56.468+00:00",
+    "swede1952.bsky.social": "2026-12-29T15:54:15.693+00:00",
+    "tarasmithson.bsky.social": "2026-12-29T09:38:24.763+00:00",
+    "pamkeenwilliams.bsky.social": "2026-12-29T15:36:45.086+00:00",
+    "markbirdingpinoso.bsky.social": "2026-12-30T06:52:35.711+00:00",
+    "lorichirp.bsky.social": "2026-12-30T02:55:24.167+00:00",
     "one-hashtag-birds.bsky.social": "2026-12-28T14:40:05.076+00:00",
-    "steddybirds.bsky.social": "2026-12-28T19:23:55.047+00:00",
-    "dwebstersf.bsky.social": "2026-12-26T15:59:20.369+00:00",
-    "leo-in-merimbula.bsky.social": "2026-12-25T06:37:22.261+00:00"
+    "steddybirds.bsky.social": "2026-12-29T18:51:03.267+00:00",
+    "dwebstersf.bsky.social": "2026-12-29T16:47:00.013+00:00",
+    "leo-in-merimbula.bsky.social": "2026-12-30T06:58:09.656+00:00"
   },
   "posts": [
+    {
+      "uri": "at://did:plc:qs5j7nbwnd3d5ewx3co2qrgu/app.bsky.feed.post/3n5ulqzqf6k2f",
+      "url": "https://bsky.app/profile/leo-in-merimbula.bsky.social/post/3n5ulqzqf6k2f",
+      "created": "2026-12-30T06:58:09.656+00:00",
+      "title": "Common Bronzewing in my Merimbula backyard",
+      "text": "Common Bronzewing in my Merimbula backyard.  #BirdOfTheDay #birds #WildOz",
+      "images": [
+        "2026-12-30_common-bronzewing-in-my-merimbula-backyard_3n5ulqzqf6k2f.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qs5j7nbwnd3d5ewx3co2qrgu/bafkreib7ygu3d5l4hiuuw2esb4aqf5jcaubzib6orfwb472qwwa7hpbfsa"
+      ],
+      "handle": "leo-in-merimbula.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1800,
+          "height": 1200,
+          "hash": "LDCis,5P4.~CNGspoeIp9anmsqIo"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n5ulh3baxs2s",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n5ulh3baxs2s",
+      "created": "2026-12-30T06:52:35.711+00:00",
+      "title": "Not a bird I get to photograph very often as they are only found in certain habitats in…",
+      "text": "Not a bird I get to photograph very often as they are only found in certain habitats in the Alicante region - Eurasian Wren. Beautiful little birds with an amazing voice. #birds #birdphotography #birding #naturephotography",
+      "images": [
+        "2026-12-30_not-a-bird-i-get-to-photograph-very-often-as-they_3n5ulh3baxs2s.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreibu3fmzp3jwue2unyeerfc27wg3ao64nwk7a3texhpu47yptte54i"
+      ],
+      "handle": "markbirdingpinoso.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1303,
+          "height": 1872,
+          "hash": "T9FG2W~X9^PGtRjc7qt9,@^%RPI,"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n5u6zzdltc24",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n5u6zzdltc24",
+      "created": "2026-12-30T03:10:32.583+00:00",
+      "title": "Long-tailed Broadbill",
+      "text": "Long-tailed Broadbill\n\n Found in the Himalayas, extending east through Northeastern India to Southeast Asia. It is the only bird in the genus Psarisomus. The long-tailed broadbill is about 25 cm (10 inches) in length and weighs between 50 and 60 grams. \n\nA gaudy, cartoonish-looking bird \n\n\uD83D\uDCF7: @rk.pai",
+      "images": [
+        "2026-12-30_long-tailed-broadbill_3n5u6zzdltc24.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreidmhyfo3egyou67mfs63segpok6lgsn3buli2mlslfbinq62gy2p4"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1434,
+          "hash": "T8Axw~?+S0tJ#a#ZvRS}%fSjW,pE"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n5u6vk2l4s24",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n5u6vk2l4s24",
+      "created": "2026-12-30T03:08:02.343+00:00",
+      "title": "Moss-backed Tanager, photo taken in Mashpi Amagusa-Ecuador",
+      "text": "Moss-backed Tanager, photo taken in Mashpi Amagusa-Ecuador\n\uD83D\uDCF7 Javier Zurita",
+      "images": [
+        "2026-12-30_moss-backed-tanager-photo-taken-in-mashpi-amagusa_3n5u6vk2l4s24.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreifjhagb66yda4c3eaaulbyybpjmflxs7ntrs5ezc7rvmdn5sparsu"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1638,
+          "height": 2048,
+          "hash": "T4AJ.rHq4_VpyEDj1S0e_0Djw#?X"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n5u6ovrwuk24",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n5u6ovrwuk24",
+      "created": "2026-12-30T03:04:19.762+00:00",
+      "title": "Coppersmith Barbet",
+      "text": "Coppersmith Barbet\n\nZ50 with Nikkor 180-600mm\n\uD83D\uDCF7 N. Fonning\n\nShivkhola, Rongtong\nIndia",
+      "images": [
+        "2026-12-30_coppersmith-barbet_3n5u6ovrwuk24.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreieszvj2xnq53ta3cmrng6v2rkw4admqktj5mveavxjdvs4g5clsze"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1946,
+          "height": 2048,
+          "hash": "T7FY[X4-XC-nD%?c?doND#D%IUoe"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n5u6lhqzwc24",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n5u6lhqzwc24",
+      "created": "2026-12-30T03:02:24.389+00:00",
+      "title": "Red-bellied Woodpecker",
+      "text": "Red-bellied Woodpecker. \n\nIt breeds mainly in the eastern United States, ranging as far south as Florida and as far north as Canada. Though it has a vivid orange-red crown and nape it is not to be confused with the red-headed woodpecker, a separate species of woodpecker.\n\n\uD83D\uDCF8: @david_wornham",
+      "images": [
+        "2026-12-30_red-bellied-woodpecker_3n5u6lhqzwc24.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreigmrwca2fhhhk7bksj2iequeyxcd6cn2wffjgg2hcggnnabb4htqy"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1440,
+          "height": 1920,
+          "hash": "TJI53,~qM{~q%Mt8o#WBoMRitRxb"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n5u6iknn4224",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n5u6iknn4224",
+      "created": "2026-12-30T03:00:46.76+00:00",
+      "title": "Ultramarine Flycatcher",
+      "text": "Ultramarine Flycatcher\n\nIncandescently beautiful male is resplendent in electric blue and snowy white. Female is dull gray-brown with paler underparts. Slight regional variations.\n\n\uD83D\uDCF8: @atul_s_deshpande",
+      "images": [
+        "2026-12-30_ultramarine-flycatcher_3n5u6iknn4224.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreihgm5o3mn37367ypx5gbupyttg437og3swxnbduzkwymflh6vo77q"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1440,
+          "height": 1800,
+          "hash": "TGFYMh~T#h=KnUWF%aW=EoXAj;s*"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n5u6encybs24",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n5u6encybs24",
+      "created": "2026-12-30T02:58:35.335+00:00",
+      "title": "Eurasian Curlew",
+      "text": "Eurasian Curlew.\n\n A large migratory wading bird best known for its long, smoothly down-curved bill, mottled brown plumage, and bubbling \"cur-lee\" call. It is listed as Near Threatened globally on the IUCN Red List due to ongoing population declines.\n\n\uD83D\uDCF8: @elenaphotosnature",
+      "images": [
+        "2026-12-30_eurasian-curlew_3n5u6encybs24.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreigjtgnx2emu6ooov6bj2rl6yiu56v4olunxchbl5qux7wcmzotoi4"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1441,
+          "hash": "TAH2Jt?aD#%1kBay_NaeIV-:jtWB"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n5u66wz5o22p",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n5u66wz5o22p",
+      "created": "2026-12-30T02:55:24.167+00:00",
+      "title": "For #WaderWednesday, my 2026 favourite photo is this Long-billed Dowitcher preening, seen…",
+      "text": "For #WaderWednesday, my 2026 favourite photo is this Long-billed Dowitcher preening, seen in September. #birds #birdphotography #ECK",
+      "images": [
+        "2026-12-30_for-waderwednesday-my-2026-favourite-photo-is-this_3n5u66wz5o22p.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreigwuh4aijvpponb6l6prphkfjaildf4y7ov4lo3vcqd7c2pubezzi"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3223,
+          "height": 2803,
+          "hash": "LIHC~8t6%%.A%KWBbcoz%%tRMcRP"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n5u4u7kywc27",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n5u4u7kywc27",
+      "created": "2026-12-30T02:31:30.291+00:00",
+      "title": "For #WoodpeckerWednesday, my 2026 favourite photo is this Red-shafted Northern Flicker…",
+      "text": "For #WoodpeckerWednesday, my 2026 favourite photo is this Red-shafted Northern Flicker seen in April. #birds #birdphotography #ECK #flicker",
+      "images": [
+        "2026-12-30_for-woodpeckerwednesday-my-2026-favourite-photo-is_3n5u4u7kywc27.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreiadfmwkv7qxhovgb3etafkv3ug2yezgmupug3bi4um67hqwiufxgm"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3668,
+          "height": 2982,
+          "hash": "LFGlnK-rtQ.4?Z?HNGRk_Mx[IVsZ"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n5tqhi2vmc2v",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n5tqhi2vmc2v",
+      "created": "2026-12-29T22:49:38.098+00:00",
+      "title": "A Tufted Titmouse looking adorable while waiting for peanut service",
+      "text": "A Tufted Titmouse looking adorable while waiting for peanut service.",
+      "images": [
+        "2026-12-29_a-tufted-titmouse-looking-adorable-while-waiting-f_3n5tqhi2vmc2v.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreidv3cwo65hu7eclrpvv3hsuqowsnideajf2uuxdqza7erpqwrbwji"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2388,
+          "height": 2794,
+          "hash": "T9GbVQ$jDO~WV?S28_EK%#-oRPtS"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n5tlp5uf222o",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n5tlp5uf222o",
+      "created": "2026-12-29T21:24:27.118+00:00",
+      "title": "A Fox Sparrow, a delightful chonker of a sparrow, that has been sticking around",
+      "text": "A Fox Sparrow, a delightful chonker of a sparrow, that has been sticking around.",
+      "images": [
+        "2026-12-29_a-fox-sparrow-a-delightful-chonker-of-a-sparrow-th_3n5tlp5uf222o.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreickkouiwpjmn5n5v4jsmiukrbaxf75y2rkpjjt7buo6pvenxwezry"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3658,
+          "height": 2650,
+          "hash": "LFHoF3t7IUozi=s:bcoIDgRkR-of"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n5td4ufaa22c",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n5td4ufaa22c",
+      "created": "2026-12-29T18:51:03.267+00:00",
+      "title": "This snowy egret shows off its #LongLegs while running through some shallow water (it…",
+      "text": "This snowy egret shows off its #LongLegs while running through some shallow water (it never took off). #BirdOfTheDay #birds #waders #egrets #birdphotography #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-29_this-snowy-egret-shows-off-its-longlegs-while-runn_3n5td4ufaa22c.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreifqdpi5emiwausohcv4d5fpbhrkhdv6szfopcnzmyrgwkxrjrv2be"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2169,
+          "height": 1446,
+          "hash": "LEGb;r%MR+t7H=t7WBaxH;oKoJf5"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6xyihaau4crtjdl3j4mfdp7o/app.bsky.feed.post/3n5t46zwpt22i",
+      "url": "https://bsky.app/profile/dwebstersf.bsky.social/post/3n5t46zwpt22i",
+      "created": "2026-12-29T16:47:00.013+00:00",
+      "title": "A mindful Kestrel sees an opportunity",
+      "text": "A mindful Kestrel sees an opportunity.\n#BirdoftheDay #BirdsinFlight #birds #nature #birdsofbluesky",
+      "images": [
+        "2026-12-29_a-mindful-kestrel-sees-an-opportunity_3n5t46zwpt22i.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6xyihaau4crtjdl3j4mfdp7o/bafkreibdathyk2e4ogt56p2p3vuvjdm4glrokb7kz5kcofuwkm3ebfv2r4"
+      ],
+      "handle": "dwebstersf.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2200,
+          "height": 1759,
+          "hash": "L9Cspo0ck8oy?bnnR%t6t4oJWWRj"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:dmzsfmbh2ieyhexwrpq3ud6f/app.bsky.feed.post/3n5szlt4vkk26",
+      "url": "https://bsky.app/profile/stevewaycott.bsky.social/post/3n5szlt4vkk26",
+      "created": "2026-12-29T16:00:00+00:00",
+      "title": "For this week's #TalonTuesday photo, we have a Bald Eagle perching peacefully in a tree…",
+      "text": "For this week's #TalonTuesday photo, we have a Bald Eagle perching peacefully in a tree below a nest site at the edge of the bay.\n\nLittle Lepreau, #NewBrunswick, Canada\nDecember 2026\n\n\uD83D\uDCF8 #birds #eagle #BAEA #nature #wildlife #photography #Nikon #Z9 #Nikkor800pf",
+      "images": [
+        "2026-12-29_for-this-week-s-talontuesday-photo-we-have-a-bald_3n5szlt4vkk26.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dmzsfmbh2ieyhexwrpq3ud6f/bafkreidvy7nzsqr336mrjt3pqmviqar2d6sj63u7ulqb62uxu3c45w4zqe"
+      ],
+      "handle": "stevewaycott.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2048,
+          "height": 1365,
+          "hash": "L39tJYtT04NKyF?cNzR;0px^%Oxv"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:mqqstj5yzs6bgj52qc3hujdo/app.bsky.feed.post/3n5szaq74qc2u",
+      "url": "https://bsky.app/profile/swede1952.bsky.social/post/3n5szaq74qc2u",
+      "created": "2026-12-29T15:54:15.693+00:00",
+      "title": "Wading Watcher",
+      "text": "Wading Watcher\n\nI saw this laughing gull (Leucophaeus atricilla) on the beach at Gulfport, Mississippi. These birds always seem to have sleepy looking eyes.  ...\n\n1/2\n\n#photo #photography #photographer #wildlife #nature #bird #birds #birding #birdwatching #birdphotography #shorebirds #laughinggull",
+      "images": [
+        "2026-12-29_wading-watcher_3n5szaq74qc2u.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mqqstj5yzs6bgj52qc3hujdo/bafkreih7avcerx5kdrkht6n6ep2d6j7orlyqbgnawh57ld6uixus7gvvae"
+      ],
+      "handle": "swede1952.bsky.social",
+      "imageMeta": [
+        {
+          "width": 865,
+          "height": 871,
+          "hash": "TSLETt%M%g8^s;axt7bIM_-;bHRj"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n5sumhmpgc25",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n5sumhmpgc25",
+      "created": "2026-12-29T14:31:20.641+00:00",
+      "title": "Per Atlantic Birding: Today’s #BirdOfTheDay theme is",
+      "text": "Per Atlantic Birding: Today’s #BirdOfTheDay theme is:\n\n#BirdsInFlight; any bird captured in flight\n\nAlt. is #LongLegs; any bird with long legs\n\nA Ring-billed Gull in flight! #birds #birdphotography #ECK",
+      "images": [
+        "2026-12-29_per-atlantic-birding-today-s-birdoftheday-theme-is_3n5sumhmpgc25.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreiftjjjvifgi7gzh5guvz2nat4m4ayae33j5udd3jzmkbq3epwxpe4"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3338,
+          "height": 2280,
+          "hash": "L8D_O0%%S6%hXWayW?kDXAe-ngbc"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:mqqstj5yzs6bgj52qc3hujdo/app.bsky.feed.post/3n5ss5mjcc22u",
+      "url": "https://bsky.app/profile/swede1952.bsky.social/post/3n5ss5mjcc22u",
+      "created": "2026-12-29T13:47:14.976+00:00",
+      "title": "The Magnificent Seven",
+      "text": "The Magnificent Seven\n\nA procession of seven black-bellied whistling ducks (Dendrocygna autumnalis) glides gracefully across the calm waters of a lake.",
+      "images": [
+        "2026-12-29_the-magnificent-seven_3n5ss5mjcc22u.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mqqstj5yzs6bgj52qc3hujdo/bafkreicwdrsxx2s33uq2zrqijodr45p555zwjlphhbw4kpxlrl6oh62l6a"
+      ],
+      "handle": "swede1952.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1261,
+          "height": 380,
+          "hash": "LFNm75^{9g~S^zofjGovNoXSnmxW"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n5smuv4prk26",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n5smuv4prk26",
+      "created": "2026-12-29T12:12:53.286+00:00",
+      "title": "For #BirdsInFlight here’s a bald eagle carrying its catch across Glacier Bay in Alaska",
+      "text": "For #BirdsInFlight here’s a bald eagle carrying its catch across Glacier Bay in Alaska. #BirdOfTheDay #birds #raptors #birdphotography #Alaska #eagles #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-29_for-birdsinflight-here-s-a-bald-eagle-carrying-its_3n5smuv4prk26.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreihoks3uavork3acml2ybxk4yweympw5pdo6xip3naeperzsqmdh7y"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1970,
+          "height": 1313,
+          "hash": "L59a?Qoz.Ttloct7NFWUtm9FrXWA"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:e6jmhyr6whp2iiupo3e4kbdm/app.bsky.feed.post/3n5seany7is2d",
+      "url": "https://bsky.app/profile/tarasmithson.bsky.social/post/3n5seany7is2d",
+      "created": "2026-12-29T09:38:24.763+00:00",
+      "title": "I snapped this White-Bellied Sea Eagle soaring high in the clouds",
+      "text": "I snapped this White-Bellied Sea Eagle soaring high in the clouds.  This was taken with a 600mm lens but he was still far away -  majestic as ever.  \uD83E\uDD85⛅\n\nTiny Noisy Miner \uD83D\uDC26‍⬛  love to chase big birds of prey out of their territory.  \uD83E\uDD77\n\n#BirdOfTheDay #BirdsInFlight #Nature #Wildlife #BirdsOfBlueSky",
+      "images": [
+        "2026-12-29_i-snapped-this-white-bellied-sea-eagle-soaring-hig_3n5seany7is2d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e6jmhyr6whp2iiupo3e4kbdm/bafkreib4mnfd5k3re7nlblsi4j5tnuo52h2otshxnnfgcxpjmrlbftxmny"
+      ],
+      "handle": "tarasmithson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 2553,
+          "hash": "LTF5v=kX0LjE-;kDIoe.9aWCt7s:"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:qs5j7nbwnd3d5ewx3co2qrgu/app.bsky.feed.post/3n5sd6bzrvc2f",
+      "url": "https://bsky.app/profile/leo-in-merimbula.bsky.social/post/3n5sd6bzrvc2f",
+      "created": "2026-12-29T09:19:11.407+00:00",
+      "title": "Little Tern.. #BirdOfTheDay #birds #WildOz",
+      "text": "Little Tern.. #BirdOfTheDay #birds #WildOz",
+      "images": [
+        "2026-12-29_little-tern-birdoftheday-birds-wildoz_3n5sd6bzrvc2f.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qs5j7nbwnd3d5ewx3co2qrgu/bafkreiadqzm2d7z6xxlhwobyrockqqmcr32fe6ixrne5jeulzauhk7masm"
+      ],
+      "handle": "leo-in-merimbula.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2000,
+          "height": 1413,
+          "hash": "L7Ct9G_44:E5-:xuR*M|9HM|-.%K"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n5scuaeyqs2v",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n5scuaeyqs2v",
+      "created": "2026-12-29T09:13:34.134+00:00",
+      "title": "My #birdoftheday #birdsinflight is this beautiful Red Kite",
+      "text": "My #birdoftheday #birdsinflight is this beautiful Red Kite. A scarce visitor to the Alicante region. #birds #birdphotography",
+      "images": [
+        "2026-12-29_my-birdoftheday-birdsinflight-is-this-beautiful-re_3n5scuaeyqs2v.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreidllg63vnvygjzdwuntlgetgwzdt2kfswjtacyna2phh55e64wejq"
+      ],
+      "handle": "markbirdingpinoso.bsky.social",
+      "imageMeta": [
+        {
+          "width": 922,
+          "height": 1248,
+          "hash": "TFOpuq%M~q={R+oz_4og9F-:t7WB"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n5sco5s22k2v",
+      "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n5sco5s22k2v",
+      "created": "2026-12-29T09:10:10.088+00:00",
+      "title": "This beautiful Common Kestrel was keeping a look out for breakfast on this post along a…",
+      "text": "This beautiful Common Kestrel was keeping a look out for breakfast on this post along a quiet lane. Super raptors. #birds #birdphotography #birding #naturephotography",
+      "images": [
+        "2026-12-29_this-beautiful-common-kestrel-was-keeping-a-look-o_3n5sco5s22k2v.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:h7mxasxv4l3llxvqsizhxqqy/bafkreigqtjzl7wmz4neqhjmy4vm3hcqjdu24bnowdhvk3buu4orjprpecu"
+      ],
+      "handle": "markbirdingpinoso.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1227,
+          "height": 1248,
+          "hash": "TBHnyn%MEu}uNF%49vS#aKEdWnof"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:e6jmhyr6whp2iiupo3e4kbdm/app.bsky.feed.post/3n5schugwek2i",
+      "url": "https://bsky.app/profile/tarasmithson.bsky.social/post/3n5schugwek2i",
+      "created": "2026-12-29T09:06:38.918+00:00",
+      "title": "#BirdsInFlight is #BirdOfTheDay theme",
+      "text": "#BirdsInFlight is #BirdOfTheDay theme.\n\nWhite-faced heron flingin'\uD83E\uDEBD over the ocean \uD83D\uDC20\uD83C\uDFD6️ at Sunset. \uD83C\uDF07\n\n#BirdPhotography #NaturePhotography #Wildlife",
+      "images": [
+        "2026-12-29_birdsinflight-is-birdoftheday-theme_3n5schugwek2i.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e6jmhyr6whp2iiupo3e4kbdm/bafkreics2bra4e7yj5pl2hcqkrtfpdcjdr5kvozlticrly3p3iv64xcg7m"
+      ],
+      "handle": "tarasmithson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3535,
+          "height": 2209,
+          "hash": "LFHB#mV@0Lt8-;j[E2NG9EWCD%Rj"
+        }
+      ]
+    },
     {
       "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n5rmuetih22x",
       "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n5rmuetih22x",
