@@ -1,20 +1,342 @@
 {
   "accounts": {
-    "elnopower.bsky.social": "2026-12-31T02:06:45.54+00:00",
-    "jocelynanderson.bsky.social": "2026-12-30T23:22:41.034+00:00",
-    "stevewaycott.bsky.social": "2026-12-30T16:00:00+00:00",
+    "elnopower.bsky.social": "2027-01-01T01:08:15.887+00:00",
+    "jocelynanderson.bsky.social": "2026-12-31T23:24:12.845+00:00",
+    "stevewaycott.bsky.social": "2026-12-31T16:00:00+00:00",
     "mikemelton.bsky.social": "2026-12-29T03:31:35.833+00:00",
-    "swede1952.bsky.social": "2026-12-30T20:40:01.904+00:00",
-    "tarasmithson.bsky.social": "2026-12-30T12:25:05.207+00:00",
+    "swede1952.bsky.social": "2026-12-31T20:36:42.742+00:00",
+    "tarasmithson.bsky.social": "2027-01-01T05:32:25.785+00:00",
     "pamkeenwilliams.bsky.social": "2026-12-29T15:36:45.086+00:00",
     "markbirdingpinoso.bsky.social": "2026-12-31T07:33:51.397+00:00",
-    "lorichirp.bsky.social": "2026-12-31T02:33:37.389+00:00",
+    "lorichirp.bsky.social": "2026-12-31T21:42:30.47+00:00",
     "one-hashtag-birds.bsky.social": "2026-12-28T14:40:05.076+00:00",
-    "steddybirds.bsky.social": "2026-12-31T00:52:59.883+00:00",
-    "dwebstersf.bsky.social": "2026-12-29T16:47:00.013+00:00",
+    "steddybirds.bsky.social": "2026-12-31T19:10:10.454+00:00",
+    "dwebstersf.bsky.social": "2026-12-31T16:13:23.26+00:00",
     "leo-in-merimbula.bsky.social": "2026-12-30T06:58:09.656+00:00"
   },
   "posts": [
+    {
+      "uri": "at://did:plc:e6jmhyr6whp2iiupo3e4kbdm/app.bsky.feed.post/3n5zhvl3qfk2s",
+      "url": "https://bsky.app/profile/tarasmithson.bsky.social/post/3n5zhvl3qfk2s",
+      "created": "2027-01-01T05:32:25.785+00:00",
+      "title": "Quiet sand, rolling surf, and no rush to be anywhere",
+      "text": "Quiet sand, rolling surf, and no rush to be anywhere.  2027 kick off. \uD83E\uDDD8‍♀️ \uD83C\uDFD6\uD83C\uDF0A\uD83E\uDD98\n\n#birds #beach #HNY #HappyNewYear #phonephotography.",
+      "images": [
+        "2027-01-01_quiet-sand-rolling-surf-and-no-rush-to-be-anywhere_3n5zhvl3qfk2s.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e6jmhyr6whp2iiupo3e4kbdm/bafkreibidg63cktfk3jx5nwp474vis2chy2hmxioulatiwm4uskedlrbr4"
+      ],
+      "handle": "tarasmithson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3608,
+          "height": 1474,
+          "hash": "LSLNVuxuM|t7yskCWBWW-5RjWCf6"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n5yz57guo22d",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n5yz57guo22d",
+      "created": "2027-01-01T01:08:15.887+00:00",
+      "title": "Peregrine Falcon",
+      "text": "Peregrine Falcon. \n\nThe peregrine falcon , also known simply as the peregrine, is a cosmopolitan bird of prey (raptor) in the family Falconidae renowned for its speed. A large, crow-sized falcon, it has a blue-grey back, barred white underparts and a black head. \n\n\uD83D\uDCF8: @keithwillisncl",
+      "images": [
+        "2027-01-01_peregrine-falcon_3n5yz57guo22d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreihcur73zvkuhmcdpgh3uvhgnf5wfjlnsfuwhuyk67okpbhdsfwqu4"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 1192,
+          "hash": "T6ELHJ^%9a}?bxbE,AOtFz^jnhT0"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n5yyz3rhks2d",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n5yyz3rhks2d",
+      "created": "2027-01-01T01:05:57.822+00:00",
+      "title": "Blue-throated Blue Flycatcher (Cyornis rubeculoides)",
+      "text": "Blue-throated Blue Flycatcher (Cyornis rubeculoides) in Nepal by Prasan Shrestha  on Wikimedia Commons.",
+      "images": [
+        "2027-01-01_blue-throated-blue-flycatcher-cyornis-rubeculoides_3n5yyz3rhks2d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreibobikcgfjs24blubn4koevfltmq7zar3cl5pbizdspoubp4rtuw4"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1080,
+          "height": 720,
+          "hash": "LAE{a]JDDN#}8{M{-:-:I7$$%hp1"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6a5rczngopjjus3w4fzm73wn/app.bsky.feed.post/3n5yywketvs2d",
+      "url": "https://bsky.app/profile/elnopower.bsky.social/post/3n5yywketvs2d",
+      "created": "2027-01-01T01:04:32.474+00:00",
+      "title": "Buller's Albatross (Thalassarche bulleri)",
+      "text": "- Buller's Albatross (Thalassarche bulleri)\nOff Eaglehawk Neck, Tasmania, Australia \n- Photo coutesy of Subhranil Das.\n- www.instagram.com/subhranildas",
+      "images": [
+        "2027-01-01_buller-s-albatross-thalassarche-bulleri_3n5yywketvs2d.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6a5rczngopjjus3w4fzm73wn/bafkreigg3lfd774bjbuhi44ujmdjym5pv3wzarztece56paz5fyzdto6ba"
+      ],
+      "handle": "elnopower.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1365,
+          "height": 2048,
+          "hash": "TcHUzrxt0g%gR*IU-=ofVrbcayjY"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n5ytd5nh4k2j",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n5ytd5nh4k2j",
+      "created": "2026-12-31T23:24:12.845+00:00",
+      "title": "A male White-breasted Nuthatch scooting down a black cherry tree",
+      "text": "A male White-breasted Nuthatch scooting down a black cherry tree.",
+      "images": [
+        "2026-12-31_a-male-white-breasted-nuthatch-scooting-down-a-bla_3n5ytd5nh4k2j.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreiansghiudshmxmmonczlkcqypxm44z2fzr326duuvs3nvfvofqfuy"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 3008,
+          "hash": "LLFFW^?b%2D%4TIUM_%M.8tStSRj"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n5ynnbwy4k2i",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n5ynnbwy4k2i",
+      "created": "2026-12-31T21:42:30.47+00:00",
+      "title": "In 2026, I had the privilege of watching a brand new Pacific Great Blue Heron rookery…",
+      "text": "In 2026, I had the privilege of watching a brand new Pacific Great Blue Heron rookery start to develop. It was an amazing 4 months! The volume of videos and stills was overwhelming but I decided on a favourite photo. I call it Feeding Time Frenzy! #birds #birdphotography #ECK #2026inReview",
+      "images": [
+        "2026-12-31_in-2026-i-had-the-privilege-of-watching-a-brand-ne_3n5ynnbwy4k2i.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreidsicm7mvklborxghmzwx3xizcdbqsceg5g6uxelic42dvhecisqu"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3494,
+          "height": 2916,
+          "hash": "LAEf=aNYu1xG_J%LM|xt%rRQW9kB"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:7z6ecty3w4vsovvvhlv7nnee/app.bsky.feed.post/3n5yklrgfxk2q",
+      "url": "https://bsky.app/profile/jocelynanderson.bsky.social/post/3n5yklrgfxk2q",
+      "created": "2026-12-31T20:47:58.338+00:00",
+      "title": "A Sandhill Crane (lesser subspecies), which are typically 3-3.5 feet tall, standing a…",
+      "text": "A Sandhill Crane (lesser subspecies), which are typically 3-3.5 feet tall, standing a little taller by perching on a log along the nature trail",
+      "images": [
+        "2026-12-31_a-sandhill-crane-lesser-subspecies-which-are-typic_3n5yklrgfxk2q.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7z6ecty3w4vsovvvhlv7nnee/bafkreifu7seqwfapjktmtdm7e24lj4dfifkll3gw5hrafaxd4gcogh2bj4"
+      ],
+      "handle": "jocelynanderson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2909,
+          "height": 4000,
+          "hash": "TCH2NB%MVX0-RjxtI:%1Nbs+R*x^"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:pinuo4mqnrzszwqqrppciidv/app.bsky.feed.post/3n5yf4ve7ws2b",
+      "url": "https://bsky.app/profile/steddybirds.bsky.social/post/3n5yf4ve7ws2b",
+      "created": "2026-12-31T19:10:10.454+00:00",
+      "title": "Since I’ve already posted what I think are my best photos of the month in previous BOTD…",
+      "text": "Since I’ve already posted what I think are my best photos of the month in previous BOTD entries, I’ll go with something different. Here are my #BestOfDecember 31st — a pair of immature pine warblers in my back yard this morning. #BirdOfTheDay #birds #warblers #backyardbirds #birdphotography #ECK \uD83E\uDEB6",
+      "images": [
+        "2026-12-31_since-i-ve-already-posted-what-i-think-are-my-best_3n5yf4ve7ws2b.jpg",
+        "2026-12-31_since-i-ve-already-posted-what-i-think-are-my-best_3n5yf4ve7ws2b_2.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreifdqxfuu2z5swnmsgz77ynfoc2w5rbwiqm5wl6n6k5nrhkhwymrh4",
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pinuo4mqnrzszwqqrppciidv/bafkreibhggums7cxotwb2q5thvvtwpq3prtfd4gkbnjw43adwjhn4gfxtq"
+      ],
+      "handle": "steddybirds.bsky.social",
+      "imageMeta": [
+        {
+          "width": 3266,
+          "height": 2177,
+          "hash": "L8DS]yEYDg={tjJOR7xB9ZOtxwM]"
+        },
+        {
+          "width": 3344,
+          "height": 2229,
+          "hash": "LDBz8]$%9FIr8^ogRjNGE8Rl?H%0"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:6xyihaau4crtjdl3j4mfdp7o/app.bsky.feed.post/3n5y3arjshs2c",
+      "url": "https://bsky.app/profile/dwebstersf.bsky.social/post/3n5y3arjshs2c",
+      "created": "2026-12-31T16:13:23.26+00:00",
+      "title": "It's been 20 years since one of these Worm-eating Warblers showed up in the Bay Area of…",
+      "text": "It's been 20 years since one of these Worm-eating Warblers showed up in the Bay Area of California.  Normally, from Central America up through the eastern seaboard, this one was extremely shy and showed itself right after sunset. \n#BirdoftheDay #BestofDecember #Birds #birdsofbluesky #nature",
+      "images": [
+        "2026-12-31_it-s-been-20-years-since-one-of-these-worm-eating_3n5y3arjshs2c.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6xyihaau4crtjdl3j4mfdp7o/bafkreieausf3sdsyh5uii4leuv37csfvywxuywipiwdfq7jhdz76hjcrk4"
+      ],
+      "handle": "dwebstersf.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2200,
+          "height": 1760,
+          "hash": "L26a-g^+9G9G?vnSZ~9Y4.N3-;%D"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:dmzsfmbh2ieyhexwrpq3ud6f/app.bsky.feed.post/3n5y2ixuphb2g",
+      "url": "https://bsky.app/profile/stevewaycott.bsky.social/post/3n5y2ixuphb2g",
+      "created": "2026-12-31T16:00:00+00:00",
+      "title": "American Goldfinch looking absolutely radiant",
+      "text": "American Goldfinch looking absolutely radiant. \n\n(Incidentally, I've tried everything to be able to read the leg band, but alas it is not readable.)\n\nSt. Andrews, #NewBrunswick, Canada\nJune 2026\n\n\uD83D\uDCF8 #birds #AMGO #nature #wildlife #photography #Nikon #Z9 #Nikkor800pf",
+      "images": [
+        "2026-12-31_american-goldfinch-looking-absolutely-radiant_3n5y2ixuphb2g.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dmzsfmbh2ieyhexwrpq3ud6f/bafkreifxva6daongm5kjsasxkvusk6l6toqcuvfkdsa4c3o3ns33dgaf7m"
+      ],
+      "handle": "stevewaycott.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2048,
+          "height": 1365,
+          "hash": "L6AxO_%x4|0g*4%x9JE9D+XJxtw6"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:mqqstj5yzs6bgj52qc3hujdo/app.bsky.feed.post/3n5xyvwixn22a",
+      "url": "https://bsky.app/profile/swede1952.bsky.social/post/3n5xyvwixn22a",
+      "created": "2026-12-31T15:31:31.901+00:00",
+      "title": "On the Tip of my Tongue",
+      "text": "On the Tip of my Tongue\n\nThis is a close-up of a male ruby-throated hummingbird (Archilochus colubris) approaching a feeder.  ...\n\n1/3\n\n#photo #photography #photographer #photographylovers #wildlife #nature #bird #birds #birding #birdwatching #birdphotography #rubythroatedhumingbird",
+      "images": [
+        "2026-12-31_on-the-tip-of-my-tongue_3n5xyvwixn22a.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mqqstj5yzs6bgj52qc3hujdo/bafkreidkeuolhwhdc5fgxa7zs3b7ufqakhiepit25y7yhznjj26dw7lnum"
+      ],
+      "handle": "swede1952.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1004,
+          "height": 748,
+          "hash": "LFK+v9IV^+}@,DPAf+-B^7%MEzNI"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:kluugpp3hvugaznikyig5xbh/app.bsky.feed.post/3n5xu32nygk2v",
+      "url": "https://bsky.app/profile/lorichirp.bsky.social/post/3n5xu32nygk2v",
+      "created": "2026-12-31T14:04:55.315+00:00",
+      "title": "Per Rob: Today's #BirdOfTheDay theme is #BestOfDecember, your best photo/photos captured…",
+      "text": "Per Rob: Today's #BirdOfTheDay theme is #BestOfDecember, your best photo/photos captured in December. \n\nDidn't get much because of the weather but on Dec.19 I saw a Steller's Jay again! Shocked to see the pink mouth since I'm fairly sure that means very young....!  #birds #birdphotography #ECK",
+      "images": [
+        "2026-12-31_per-rob-today-s-birdoftheday-theme-is-bestofdecemb_3n5xu32nygk2v.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kluugpp3hvugaznikyig5xbh/bafkreid7oewhw3cougi2jdhwb4vbzh7mstkhxtonskjqqsrjz4iybhlitq"
+      ],
+      "handle": "lorichirp.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2450,
+          "height": 1688,
+          "hash": "LAFr|wR:?GVr~o$|RjRj--MxE3x]"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:mqqstj5yzs6bgj52qc3hujdo/app.bsky.feed.post/3n5xrwgjwh22a",
+      "url": "https://bsky.app/profile/swede1952.bsky.social/post/3n5xrwgjwh22a",
+      "created": "2026-12-31T13:26:32.516+00:00",
+      "title": "The Plover Dash",
+      "text": "The Plover Dash",
+      "images": [
+        "2026-12-31_the-plover-dash_3n5xrwgjwh22a.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mqqstj5yzs6bgj52qc3hujdo/bafkreiftshpxecx74gcshytynkuvckm6l6tden5726u3psy5fx6otdrdlq"
+      ],
+      "handle": "swede1952.bsky.social",
+      "imageMeta": [
+        {
+          "width": 1024,
+          "height": 731,
+          "hash": "LGHU:|tR9E%M_4R-ISxuDhRi%gkE"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:e6jmhyr6whp2iiupo3e4kbdm/app.bsky.feed.post/3n5xqhfvles2i",
+      "url": "https://bsky.app/profile/tarasmithson.bsky.social/post/3n5xqhfvles2i",
+      "created": "2026-12-31T13:00:14.766+00:00",
+      "title": "Happy New Year from Australia",
+      "text": "Happy New Year from Australia! \uD83C\uDF86\uD83E\uDD42\uD83C\uDDE6\uD83C\uDDFA \n\nIt’s just turned into 2027 and... so far, so good. See you all in this timeline soon! \uD83C\uDF0E\uD83C\uDF0D\uD83C\uDF0F⏳✨\n\nHere’s a Little Black Cormorant. \uD83D\uDDA4\uD83D\uDC9A\uD83D\uDCF7\n\n#BirdPhotography #Birds #HappyNewYear #Australia #BirdOfTheDay #PeaceandLove",
+      "images": [
+        "2026-12-31_happy-new-year-from-australia_3n5xqhfvles2i.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e6jmhyr6whp2iiupo3e4kbdm/bafkreifnbty4g5aufzg6ykgl4nyfdg45jhm67j2ogql4yndgvd6ebx5wau"
+      ],
+      "handle": "tarasmithson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 2006,
+          "height": 1851,
+          "hash": "LE61lP%OK*L2Q5Orm-wJTBaJrDnO"
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:e6jmhyr6whp2iiupo3e4kbdm/app.bsky.feed.post/3n5xdd22rqc2h",
+      "url": "https://bsky.app/profile/tarasmithson.bsky.social/post/3n5xdd22rqc2h",
+      "created": "2026-12-31T09:05:09.514+00:00",
+      "title": "Despite the name, magpie-larks aren't actually magpies or larks - they're giant monarch…",
+      "text": "Despite the name, magpie-larks aren't actually magpies or larks - they're giant monarch flycatchers. \uD83E\uDEB0\uD83D\uDC26‍⬛\n\n#Birds #BirdOfTheDay #BestOfDecember #Photography #BirdOfTheDay #Nature #Wildlife",
+      "images": [
+        "2026-12-31_despite-the-name-magpie-larks-aren-t-actually-magp_3n5xdd22rqc2h.jpg"
+      ],
+      "imageUrls": [
+        "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:e6jmhyr6whp2iiupo3e4kbdm/bafkreibfew75xm5ynfhaxlnyi7p2d67673s7g7fvboig5ma2ter3n3d3se"
+      ],
+      "handle": "tarasmithson.bsky.social",
+      "imageMeta": [
+        {
+          "width": 4000,
+          "height": 2480,
+          "hash": "LRC$r^NG9ZRjW=RkaeoK0L%2xuof"
+        }
+      ]
+    },
     {
       "uri": "at://did:plc:h7mxasxv4l3llxvqsizhxqqy/app.bsky.feed.post/3n5x67rpt6c2a",
       "url": "https://bsky.app/profile/markbirdingpinoso.bsky.social/post/3n5x67rpt6c2a",
